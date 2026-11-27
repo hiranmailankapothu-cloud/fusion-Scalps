@@ -1,0 +1,16 @@
+{
+    "classes": [
+        "Alopecia Areata",
+        "Contact Dermatitis",
+        "Folliculitis",
+        "Lichen Planus",
+        "Normal Scalp"
+    ],
+    "num_classes": 5,
+    "normal_scalp_index": 4,
+    "original_checkpoint_sha256": "5EA3F7C05CB10233EC4128817DD9267446D0BE993E65F3E601B96333DEE2088F",
+    "updated_checkpoint_sha256": "EF747651560173F810E593EE272333699822734A39381228802D86BAFF140C9B",
+    "best_epoch": 2,
+    "best_normal_val_acc": 11.11111111111111,
+    "zero_fp_constraint_satisfied": true
+}

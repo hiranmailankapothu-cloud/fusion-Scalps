@@ -1,0 +1,29 @@
+
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+pymongo[srv]
+pillow
+numpy
+pydantic[email]
+httpx
+
+# Authentication
+passlib[bcrypt]
+python-jose[cryptography]
+email-validator
+
+# Machine Learning
+torch
+torchvision
+timm
+ultralytics
+opencv-python-headless
+joblib
+scikit-learn
+
+# RAG
+sentence-transformers
+faiss-cpu
+openai

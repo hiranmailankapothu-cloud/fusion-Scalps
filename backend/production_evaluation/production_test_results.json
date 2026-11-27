@@ -1,0 +1,71 @@
+{
+    "checkpoint_filename": "best_full_roi_fusion.pth",
+    "checkpoint_sha256": "5EA3F7C05CB10233EC4128817DD9267446D0BE993E65F3E601B96333DEE2088F",
+    "architecture": "FullImageROIFusion (Dual ConvNeXt-V2 Tiny)",
+    "num_classes": 4,
+    "classes": [
+        "Alopecia Areata",
+        "Contact Dermatitis",
+        "Folliculitis",
+        "Lichen Planus"
+    ],
+    "total_test_samples": 480,
+    "overall_accuracy": 100.0,
+    "macro_precision": 100.0,
+    "macro_recall": 100.0,
+    "macro_f1": 100.0,
+    "weighted_f1": 100.0,
+    "per_class_metrics": {
+        "Alopecia Areata": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        },
+        "Contact Dermatitis": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        },
+        "Folliculitis": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        },
+        "Lichen Planus": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        }
+    },
+    "confusion_matrix": [
+        [
+            120,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            120,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            120,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            120
+        ]
+    ],
+    "confused_classes_count": 0
+}

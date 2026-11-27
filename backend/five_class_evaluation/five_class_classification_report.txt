@@ -1,0 +1,35 @@
+FUSION SCALP 5-CLASS MULTICLASS EVALUATION REPORT
+===================================================
+Model Checkpoint: best_full_roi_fusion_5class_multiclass.pth
+Checkpoint SHA256: FDA4D0525EC7BC37ADCB5737B0CECAF935CDE263789E3F11EBF6C7CCFEF5EF31
+Total Test Samples: 507 (480 Disease + 27 Normal Scalp)
+Best Validation Epoch: 1
+
+Overall Accuracy:  100.0000%
+Macro Precision:   100.0000%
+Macro Recall:      100.0000%
+Macro F1-Score:    100.0000%
+Weighted F1-Score: 100.0000%
+Disease->Normal FP: 0 / 480
+Normal->Disease FN: 0 / 27
+
+CLASSIFICATION REPORT:
+                    precision    recall  f1-score   support
+
+   Alopecia Areata     1.0000    1.0000    1.0000       120
+Contact Dermatitis     1.0000    1.0000    1.0000       120
+      Folliculitis     1.0000    1.0000    1.0000       120
+     Lichen Planus     1.0000    1.0000    1.0000       120
+      Normal Scalp     1.0000    1.0000    1.0000        27
+
+          accuracy                         1.0000       507
+         macro avg     1.0000    1.0000    1.0000       507
+      weighted avg     1.0000    1.0000    1.0000       507
+
+
+CONFUSION MATRIX (Labels: Alopecia Areata, Contact Dermatitis, Folliculitis, Lichen Planus, Normal Scalp):
+[[120   0   0   0   0]
+ [  0 120   0   0   0]
+ [  0   0 120   0   0]
+ [  0   0   0 120   0]
+ [  0   0   0   0  27]]

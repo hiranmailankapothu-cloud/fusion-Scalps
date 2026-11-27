@@ -1,0 +1,34 @@
+CONDITION: Normal Scalp
+
+DESCRIPTION
+A normal, healthy scalp is characterized by intact, physiological epidermal barrier function and standard follicular patterns without signs of active inflammation, infection, excessive scaling, or pathological hair loss.
+
+ANATOMICAL AND DERMOSCOPIC FEATURES
+- Intact epidermal surface with uniform pigmentation corresponding to individual skin phototype.
+- Regularly distributed follicular units (pilosebaceous ostia) containing healthy terminal or vellus hair shafts.
+- Normal follicular openings without peripilar casts, keratotic follicular plugging, pustules, or follicular hyperkeratosis.
+- Interfollicular skin is clear with minimal physiological desquamation and absence of erythema, induration, or scaling.
+- Normal, physiological microvascular network without arborizing, dotted, or tortuous dilated vessels typical of inflammatory dermatoses.
+- Preserved follicular ostia without evidence of cicatricial (scarring) destruction or fibrotic white patches.
+
+ABSENCE OF DISEASE CHARACTERISTICS
+- No patchy, sharply circumscribed hair loss patches characteristic of Alopecia Areata.
+- No marked follicular erythema, follicular pustules, or papules characteristic of Folliculitis.
+- No violaceous plaques, hyperkeratotic follicular spines, or scarring alopecia characteristic of Lichen Planus.
+- No diffuse intense erythema, vesicular weeping, or eczematous crusting indicative of Contact Dermatitis.
+
+GENERAL SCALP CARE AND HYGIENE
+- Regular cleansing with mild, pH-balanced hair shampoos appropriate for individual hair and scalp type.
+- Avoiding harsh mechanical traction, high-heat styling, and irritant chemical treatments.
+- Maintaining adequate scalp hydration and protecting the scalp from excessive ultraviolet (UV) radiation.
+- Prompt evaluation if any changes in sensation (itching, burning, pain) or visible lesions develop.
+
+MEDICAL EVALUATION AND CLINICAL CAVEAT
+The classification of Normal Scalp by this AI computer vision model indicates dermoscopic patterns resembling healthy scalp skin.
+This automated evaluation is an assistive informational tool and does not constitute a certified medical or clinical dermatological diagnosis.
+Subclinical conditions, early-stage hair thinning, or systemic etiologies may not be apparent on surface imaging alone. Any persistent symptoms, shedding, irritation, or scalp discomfort should be evaluated in person by a board-certified dermatologist or trichologist.
+
+SOURCE
+Dermatology and Trichology Clinical Reference Guidelines
+https://www.aad.org/public/everyday-care/hair-scalp-care
+

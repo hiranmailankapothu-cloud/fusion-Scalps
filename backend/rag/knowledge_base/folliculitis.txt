@@ -1,0 +1,38 @@
+DISEASE: Folliculitis
+
+DESCRIPTION
+Folliculitis is a condition involving the hair follicles. It can appear on many areas of the skin.
+
+COMMON FEATURES
+- Acne-like breakouts
+- Red spots or bumps
+- Itching
+- Pain or tenderness in some cases
+- A red ring may appear around individual spots
+
+CAUSES AND TRIGGERS
+Folliculitis can occur when hair follicles are damaged and microorganisms enter the follicles.
+
+Possible factors include:
+- Improperly maintained hot tubs
+- Shaving
+- Plucking
+- Waxing
+- Tight clothing or equipment
+- Certain medications or substances applied to the skin
+
+GENERAL MANAGEMENT
+Some cases can improve after the factor causing the folliculitis is stopped.
+
+Warm compresses may help provide relief.
+
+When shaving, plucking, or waxing contributes to the problem, stopping the activity may be recommended.
+
+MEDICAL EVALUATION
+A dermatologist can help determine whether a condition is folliculitis because other skin conditions can produce similar acne-like appearances.
+
+An AI image prediction should not be considered a confirmed diagnosis.
+
+SOURCE
+American Academy of Dermatology
+https://www.aad.org/public/diseases/a-z/folliculitis

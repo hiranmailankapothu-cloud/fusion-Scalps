@@ -1,0 +1,46 @@
+{
+    "original_disease_test_accuracy": 100.0,
+    "updated_disease_test_accuracy": 100.0,
+    "disease_misclassified_as_normal": 0,
+    "normal_scalp_test_accuracy": 3.7,
+    "normal_scalp_test_correct": "1/27",
+    "total_test_samples_evaluated": 507,
+    "confusion_matrix": [
+        [
+            120,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            120,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            120,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            120,
+            0
+        ],
+        [
+            3,
+            21,
+            0,
+            2,
+            1
+        ]
+    ],
+    "classification_report": "                    precision    recall  f1-score   support\n\n   Alopecia Areata     0.9756    1.0000    0.9877       120\nContact Dermatitis     0.8511    1.0000    0.9195       120\n      Folliculitis     1.0000    1.0000    1.0000       120\n     Lichen Planus     0.9836    1.0000    0.9917       120\n      Normal Scalp     1.0000    0.0370    0.0714        27\n\n          accuracy                         0.9487       507\n         macro avg     0.9621    0.8074    0.7941       507\n      weighted avg     0.9551    0.9487    0.9266       507\n"
+}

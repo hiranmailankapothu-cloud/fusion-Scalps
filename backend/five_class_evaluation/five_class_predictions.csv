@@ -1,0 +1,508 @@
+image_filename,true_class,predicted_class,confidence,confidence_percent,correct,yolo_detected
+alopecia_areata_0022_jpg.rf.18212b8b0cc6f2e385f089103007aacb.jpg,Alopecia Areata,Alopecia Areata,0.998166,99.82,True,True
+alopecia_areata_0028_jpg.rf.5a832da4d3aaeebc31911b262e93ed2a.jpg,Alopecia Areata,Alopecia Areata,0.987336,98.73,True,True
+alopecia_areata_0030_jpg.rf.d44f78be7e80ed4e42c1c4ac164b09c8.jpg,Alopecia Areata,Alopecia Areata,0.97143,97.14,True,True
+alopecia_areata_0038_jpg.rf.9cabcbbcc9311588b4d5f7b9349c52fd.jpg,Alopecia Areata,Alopecia Areata,0.996847,99.68,True,True
+alopecia_areata_0040_jpg.rf.0bb9682e16d6ab8bdf4223bff66fb4bf.jpg,Alopecia Areata,Alopecia Areata,0.970405,97.04,True,True
+alopecia_areata_0078_jpg.rf.2d465e61eeff06d35f10521bdad14c2e.jpg,Alopecia Areata,Alopecia Areata,0.98717,98.72,True,True
+alopecia_areata_0123_jpg.rf.658c6b2ceda5db832cddbcbd371b5734.jpg,Alopecia Areata,Alopecia Areata,0.998683,99.87,True,True
+alopecia_areata_0129_jpg.rf.bf31fb7e12c0875c1a5fc5ef3d1e1680.jpg,Alopecia Areata,Alopecia Areata,0.999698,99.97,True,True
+alopecia_areata_0134_jpg.rf.d313e5fdb1fab2301f0bd65bad6e837b.jpg,Alopecia Areata,Alopecia Areata,0.999446,99.94,True,True
+alopecia_areata_0145_jpg.rf.6dd29e6e02edf352a3168aecbda3ba2a.jpg,Alopecia Areata,Alopecia Areata,0.983937,98.39,True,True
+alopecia_areata_0155_jpg.rf.13d88aa8e05eb6d13351eeb4e0c8d6d5.jpg,Alopecia Areata,Alopecia Areata,0.998259,99.83,True,True
+alopecia_areata_0163_jpg.rf.1d7bf2ce737085748bfe37442d2ca0dd.jpg,Alopecia Areata,Alopecia Areata,0.991855,99.19,True,True
+alopecia_areata_0169_jpg.rf.ad498e4e88f8f0951359d78742961ae4.jpg,Alopecia Areata,Alopecia Areata,0.987741,98.77,True,True
+alopecia_areata_0172_jpg.rf.7a9ad06074afed8bbfc092aa882f404e.jpg,Alopecia Areata,Alopecia Areata,0.987814,98.78,True,True
+alopecia_areata_0174_jpg.rf.33832bf5cdc5b505bf139fa62b4e93a0.jpg,Alopecia Areata,Alopecia Areata,0.97618,97.62,True,True
+alopecia_areata_0182_jpg.rf.366648008922944ee050c4e500a4907c.jpg,Alopecia Areata,Alopecia Areata,0.95194,95.19,True,True
+alopecia_areata_0191_jpg.rf.fbdcc810a09c1b59fbaa9caad51bef3e.jpg,Alopecia Areata,Alopecia Areata,0.982778,98.28,True,True
+alopecia_areata_0208_jpg.rf.b6e3be0e9bd4e0aa2eaf8d9bb891f92e.jpg,Alopecia Areata,Alopecia Areata,0.971024,97.1,True,True
+alopecia_areata_0210_jpg.rf.266cf2ff82d034d6b28f2bbc47c78a77.jpg,Alopecia Areata,Alopecia Areata,0.995003,99.5,True,True
+alopecia_areata_0214_jpg.rf.5efd452edec0757e568cae0f656af956.jpg,Alopecia Areata,Alopecia Areata,0.990514,99.05,True,True
+alopecia_areata_0237_jpg.rf.2a5e1275fe7123b91045a0449d73e7c9.jpg,Alopecia Areata,Alopecia Areata,0.966358,96.64,True,True
+alopecia_areata_0238_jpg.rf.c63f1311c7dfc20423ff54be8700cdbb.jpg,Alopecia Areata,Alopecia Areata,0.996674,99.67,True,True
+alopecia_areata_0249_jpg.rf.30e0395fab4a809dc8ce766ddf8b88fe.jpg,Alopecia Areata,Alopecia Areata,0.990863,99.09,True,True
+alopecia_areata_0254_jpg.rf.e34f3794d02df2b4dd6fbe768a6058a7.jpg,Alopecia Areata,Alopecia Areata,0.97506,97.51,True,True
+alopecia_areata_0258_jpg.rf.6846993479ee15dc07f09bca45ece7f1.jpg,Alopecia Areata,Alopecia Areata,0.999372,99.94,True,True
+alopecia_areata_0267_jpg.rf.542360a5c40d05888989d437f7db6fec.jpg,Alopecia Areata,Alopecia Areata,0.999333,99.93,True,True
+alopecia_areata_0313_jpg.rf.5e4c39d16df397c8516c4f90681c9d2d.jpg,Alopecia Areata,Alopecia Areata,0.991475,99.15,True,True
+alopecia_areata_0331_jpg.rf.05e83f5387c3cc6f461eea39928d9f05.jpg,Alopecia Areata,Alopecia Areata,0.999713,99.97,True,True
+alopecia_areata_0332_jpg.rf.cf91787263464e77ff1d377b2834b41b.jpg,Alopecia Areata,Alopecia Areata,0.993133,99.31,True,True
+alopecia_areata_0341_jpg.rf.21db84b736f8e16092b144d3c703dfdc.jpg,Alopecia Areata,Alopecia Areata,0.999076,99.91,True,True
+alopecia_areata_0358_jpg.rf.01cb18cf5b5370193879c42646b39817.jpg,Alopecia Areata,Alopecia Areata,0.956822,95.68,True,True
+alopecia_areata_0364_jpg.rf.d85c941c989e39a507f94bf1657ab8f6.jpg,Alopecia Areata,Alopecia Areata,0.992249,99.22,True,True
+alopecia_areata_0376_jpg.rf.f666b2f7874d52bf2cb9b9d07d535cbd.jpg,Alopecia Areata,Alopecia Areata,0.997098,99.71,True,True
+alopecia_areata_0386_jpg.rf.7e301bb428a71a36cb43699e38fa8bb2.jpg,Alopecia Areata,Alopecia Areata,0.998472,99.85,True,True
+alopecia_areata_0392_jpg.rf.cf63ce596d9abee7c5f16d4f9edf3a58.jpg,Alopecia Areata,Alopecia Areata,0.997581,99.76,True,True
+alopecia_areata_0400_jpg.rf.e74b8587a9b54c99095de1cb52d1a473.jpg,Alopecia Areata,Alopecia Areata,0.992868,99.29,True,True
+alopecia_areata_0402_jpg.rf.486e02b37cbfa1957ec5f6a2c8a44dfe.jpg,Alopecia Areata,Alopecia Areata,0.999142,99.91,True,True
+alopecia_areata_0410_jpg.rf.c2ca90eea4829f785805b4ef5ad3b363.jpg,Alopecia Areata,Alopecia Areata,0.951612,95.16,True,True
+alopecia_areata_0421_jpg.rf.007e5cb49179a6e6862b48021b590a22.jpg,Alopecia Areata,Alopecia Areata,0.999364,99.94,True,True
+alopecia_areata_0423_jpg.rf.65e7aa88c559a02b659c13c5e14493f6.jpg,Alopecia Areata,Alopecia Areata,0.992343,99.23,True,True
+alopecia_areata_0437_jpg.rf.1b4bd0dc2b420f0ef5a9313da9901e68.jpg,Alopecia Areata,Alopecia Areata,0.999816,99.98,True,True
+alopecia_areata_0444_jpg.rf.55b7e8a2268988b3e1b4eb6122e8224d.jpg,Alopecia Areata,Alopecia Areata,0.999737,99.97,True,True
+alopecia_areata_0451_jpg.rf.fe2a8818b71987fe24f1f54c20d0c58b.jpg,Alopecia Areata,Alopecia Areata,0.975243,97.52,True,True
+alopecia_areata_0464_jpg.rf.a41d1ba4c8c090e1e8779aa0880400b8.jpg,Alopecia Areata,Alopecia Areata,0.994585,99.46,True,True
+alopecia_areata_0467_jpg.rf.366c134a2258c30beb51f9d153d2a7df.jpg,Alopecia Areata,Alopecia Areata,0.999155,99.92,True,True
+alopecia_areata_0478_jpg.rf.26f8bb3b51cf51ac9c41a895225d6b8c.jpg,Alopecia Areata,Alopecia Areata,0.998864,99.89,True,True
+alopecia_areata_0488_jpg.rf.d18e9852768a155552a823bab08618fe.jpg,Alopecia Areata,Alopecia Areata,0.960853,96.09,True,True
+alopecia_areata_0491_jpg.rf.e00ebfb36fe1be8d2414814c676340ff.jpg,Alopecia Areata,Alopecia Areata,0.96289,96.29,True,True
+alopecia_areata_0504_jpg.rf.9637189720767d79e617edb81d934c5d.jpg,Alopecia Areata,Alopecia Areata,0.981241,98.12,True,True
+alopecia_areata_0518_jpg.rf.70e71ec81a472f0e45093f583818459c.jpg,Alopecia Areata,Alopecia Areata,0.935381,93.54,True,True
+alopecia_areata_0521_jpg.rf.7a7dba0ecc5c8c8c19cf7ea6221a6ef1.jpg,Alopecia Areata,Alopecia Areata,0.99678,99.68,True,True
+alopecia_areata_0551_jpg.rf.1daa9d0a9b40767b055bc7d9651db422.jpg,Alopecia Areata,Alopecia Areata,0.945171,94.52,True,True
+alopecia_areata_0552_jpg.rf.6af8dc49e674d83c58d4dffdc7eb10d9.jpg,Alopecia Areata,Alopecia Areata,0.964948,96.49,True,True
+alopecia_areata_0553_jpg.rf.d2369c31edbccbacdb2319b9e416a658.jpg,Alopecia Areata,Alopecia Areata,0.997264,99.73,True,True
+alopecia_areata_0555_jpg.rf.916cab81f5ff14ae8c01bdf17136a3d0.jpg,Alopecia Areata,Alopecia Areata,0.993342,99.33,True,True
+alopecia_areata_0567_jpg.rf.e01e66467364a46c37b17b52fa214062.jpg,Alopecia Areata,Alopecia Areata,0.999884,99.99,True,True
+alopecia_areata_0575_jpg.rf.bcf4b2f16326dd4a08d595f0b5db0951.jpg,Alopecia Areata,Alopecia Areata,0.990513,99.05,True,True
+alopecia_areata_0604_jpg.rf.ed34eeeb851035820bb6c0f94e4c04ec.jpg,Alopecia Areata,Alopecia Areata,0.992619,99.26,True,True
+alopecia_areata_0626_jpg.rf.9af72b6572da70f97a0742da67a90f42.jpg,Alopecia Areata,Alopecia Areata,0.992656,99.27,True,True
+alopecia_areata_0645_jpg.rf.caf2ad6f653936004ccaeea43b7191cb.jpg,Alopecia Areata,Alopecia Areata,0.991553,99.16,True,True
+alopecia_areata_0662_jpg.rf.bf89e0520097c13065b83097cfab3d21.jpg,Alopecia Areata,Alopecia Areata,0.913999,91.4,True,True
+alopecia_areata_0666_jpg.rf.074c6ad116996ac780fe2d0144009c42.jpg,Alopecia Areata,Alopecia Areata,0.844645,84.46,True,True
+alopecia_areata_0672_jpg.rf.2d0e095e9a441e7e9e5259b393155cc2.jpg,Alopecia Areata,Alopecia Areata,0.982869,98.29,True,True
+alopecia_areata_0680_jpg.rf.bdda54eff9dd6d3110b7ad5ac0f01ca2.jpg,Alopecia Areata,Alopecia Areata,0.998066,99.81,True,True
+alopecia_areata_0694_jpg.rf.f689b36f4fae32ce9c8cfe9194038381.jpg,Alopecia Areata,Alopecia Areata,0.977599,97.76,True,True
+alopecia_areata_0696_jpg.rf.bd7d1e8bfda673bae71234c290978ae5.jpg,Alopecia Areata,Alopecia Areata,0.988751,98.88,True,True
+alopecia_areata_0697_jpg.rf.3584b26fd6c75ba4bd9d7475982e67eb.jpg,Alopecia Areata,Alopecia Areata,0.997309,99.73,True,True
+alopecia_areata_0700_jpg.rf.c95c980b41bd4cd5e78056b3c3e00a10.jpg,Alopecia Areata,Alopecia Areata,0.999773,99.98,True,True
+alopecia_areata_0708_jpg.rf.aacceaa218541ce50eaede40b49e05bf.jpg,Alopecia Areata,Alopecia Areata,0.997824,99.78,True,True
+alopecia_areata_0714_jpg.rf.e3725d429bbb9b61caafd55771e814b0.jpg,Alopecia Areata,Alopecia Areata,0.981712,98.17,True,True
+alopecia_areata_0727_jpg.rf.16d96b91292753c0bd2d466ba6e03aa1.jpg,Alopecia Areata,Alopecia Areata,0.856804,85.68,True,True
+alopecia_areata_0739_jpg.rf.ade7c7dcc8083c64dfd13e3300c57f26.jpg,Alopecia Areata,Alopecia Areata,0.993446,99.34,True,True
+alopecia_areata_0742_jpg.rf.1143e4aa9f4726c176a10bf3d8e63593.jpg,Alopecia Areata,Alopecia Areata,0.880349,88.03,True,True
+alopecia_areata_0754_jpg.rf.b31275b7ef9485154298a3b15e6df438.jpg,Alopecia Areata,Alopecia Areata,0.998694,99.87,True,True
+alopecia_areata_0763_jpg.rf.32c225afd5e1e27a6910add67aa698eb.jpg,Alopecia Areata,Alopecia Areata,0.992661,99.27,True,True
+alopecia_areata_0813_jpg.rf.ac8ba188987586f7e07d23f8afab7c4b.jpg,Alopecia Areata,Alopecia Areata,0.998598,99.86,True,True
+alopecia_areata_0842_jpg.rf.d70487b0728c53747aeb9d0fff643477.jpg,Alopecia Areata,Alopecia Areata,0.987731,98.77,True,True
+alopecia_areata_0852_jpg.rf.75933d7b8b206293debe6a1798ff1f29.jpg,Alopecia Areata,Alopecia Areata,0.998456,99.85,True,True
+alopecia_areata_0870_jpg.rf.898ab7e7de15dc9a783b5c883e89187d.jpg,Alopecia Areata,Alopecia Areata,0.989072,98.91,True,True
+alopecia_areata_0879_jpg.rf.c562e8f957697900219f5d8da3a5c70b.jpg,Alopecia Areata,Alopecia Areata,0.991207,99.12,True,True
+alopecia_areata_0899_jpg.rf.e43ccd1b2d22932432c5b48800a4ae21.jpg,Alopecia Areata,Alopecia Areata,0.991499,99.15,True,True
+alopecia_areata_0903_jpg.rf.9919475614b0d7007c4e49ca4f0ee5ab.jpg,Alopecia Areata,Alopecia Areata,0.996849,99.68,True,True
+alopecia_areata_0931_jpg.rf.debd26a0d7af1e5850d8fb8c6a173307.jpg,Alopecia Areata,Alopecia Areata,0.957779,95.78,True,True
+alopecia_areata_0935_jpg.rf.917e2ad1b49b20bb16ff0a27103fd192.jpg,Alopecia Areata,Alopecia Areata,0.999684,99.97,True,True
+alopecia_areata_0943_jpg.rf.edc64b1c1814dd3621b2b22ba11c5e2b.jpg,Alopecia Areata,Alopecia Areata,0.985029,98.5,True,True
+alopecia_areata_0965_jpg.rf.73c321fcc4f598e119d04a5b776b524c.jpg,Alopecia Areata,Alopecia Areata,0.999602,99.96,True,True
+alopecia_areata_0969_jpg.rf.620596ea735612a6fcb3645ef2b3ebdb.jpg,Alopecia Areata,Alopecia Areata,0.99763,99.76,True,True
+alopecia_areata_0974_jpg.rf.af1943c11dddd2f0e6d0d91fa5d949de.jpg,Alopecia Areata,Alopecia Areata,0.994824,99.48,True,True
+alopecia_areata_0980_jpg.rf.41c13fc9b3b86ebbae105d7a82021e43.jpg,Alopecia Areata,Alopecia Areata,0.988052,98.81,True,True
+alopecia_areata_0995_jpg.rf.f22d610630547f630cfa80c216ecc738.jpg,Alopecia Areata,Alopecia Areata,0.974144,97.41,True,True
+alopecia_areata_1005_jpg.rf.f44395e28a021f186bb72224024e8ba4.jpg,Alopecia Areata,Alopecia Areata,0.978519,97.85,True,True
+alopecia_areata_1008_jpg.rf.7b0ea7178ae070139a7e603d596c70d7.jpg,Alopecia Areata,Alopecia Areata,0.999322,99.93,True,True
+alopecia_areata_1012_jpg.rf.481f8af388417b17695881ac1e86e440.jpg,Alopecia Areata,Alopecia Areata,0.869594,86.96,True,True
+alopecia_areata_1024_jpg.rf.a6fa89e814d9f45114dd892a7ce27b35.jpg,Alopecia Areata,Alopecia Areata,0.984178,98.42,True,True
+alopecia_areata_1026_jpg.rf.8668a6dd6699c7684b9d426ea7d16958.jpg,Alopecia Areata,Alopecia Areata,0.811291,81.13,True,True
+alopecia_areata_1034_jpg.rf.a188f948798a1bcd91668fc7d32ccc00.jpg,Alopecia Areata,Alopecia Areata,0.998032,99.8,True,True
+alopecia_areata_1042_jpg.rf.fc51be6e23c16aab527f67c2f0924dcb.jpg,Alopecia Areata,Alopecia Areata,0.963178,96.32,True,True
+alopecia_areata_1044_jpg.rf.a04c1a2770249c9025b10f0f6adbb07d.jpg,Alopecia Areata,Alopecia Areata,0.998564,99.86,True,True
+alopecia_areata_1058_jpg.rf.34646046fb5b17be5325bedebd335c87.jpg,Alopecia Areata,Alopecia Areata,0.99948,99.95,True,True
+alopecia_areata_1059_jpg.rf.95fa29dcb6d0721cb66f08852ac55236.jpg,Alopecia Areata,Alopecia Areata,0.944606,94.46,True,True
+alopecia_areata_1067_jpg.rf.dcea710005124f3150e8b8316bbecdb3.jpg,Alopecia Areata,Alopecia Areata,0.997892,99.79,True,True
+alopecia_areata_1069_jpg.rf.95b615a08e2b6cba789909b19d825eb2.jpg,Alopecia Areata,Alopecia Areata,0.8742,87.42,True,True
+alopecia_areata_1070_jpg.rf.d9026d6530368e51e743b326d86672ce.jpg,Alopecia Areata,Alopecia Areata,0.995749,99.57,True,True
+alopecia_areata_1071_jpg.rf.c6addf70e27e654da3208df6d3a6ec9d.jpg,Alopecia Areata,Alopecia Areata,0.996701,99.67,True,True
+alopecia_areata_1076_jpg.rf.e740158722273b675fb07ab104718379.jpg,Alopecia Areata,Alopecia Areata,0.999648,99.96,True,True
+alopecia_areata_1089_jpg.rf.f0b7a2c258da045b5796fe3413d65d78.jpg,Alopecia Areata,Alopecia Areata,0.999132,99.91,True,True
+alopecia_areata_1102_jpg.rf.dbc391f8c7d7d98dc0fc982f225a15c5.jpg,Alopecia Areata,Alopecia Areata,0.988686,98.87,True,True
+alopecia_areata_1109_jpg.rf.50b687b5db34d532220489b4be884739.jpg,Alopecia Areata,Alopecia Areata,0.979335,97.93,True,True
+alopecia_areata_1111_jpg.rf.a0db5bc45e75301a8b0949dddbd80f18.jpg,Alopecia Areata,Alopecia Areata,0.967743,96.77,True,True
+alopecia_areata_1115_jpg.rf.bfa09aa85fee95661f52db1a22a2bc8f.jpg,Alopecia Areata,Alopecia Areata,0.994244,99.42,True,True
+alopecia_areata_1122_jpg.rf.94147f94f3673e6eff1ecdec5f1c5679.jpg,Alopecia Areata,Alopecia Areata,0.99572,99.57,True,True
+alopecia_areata_1132_jpg.rf.3767c908d8dc76c21051e05e428e4712.jpg,Alopecia Areata,Alopecia Areata,0.992184,99.22,True,True
+alopecia_areata_1137_jpg.rf.d10d961d4069096a1ab696ff1e334a65.jpg,Alopecia Areata,Alopecia Areata,0.963411,96.34,True,True
+alopecia_areata_1155_jpg.rf.9d27957959a3410eb9285d6ccc485b3e.jpg,Alopecia Areata,Alopecia Areata,0.99865,99.87,True,True
+alopecia_areata_1166_jpg.rf.93d5dbf772604663fcc82d80f95eea94.jpg,Alopecia Areata,Alopecia Areata,0.999285,99.93,True,True
+alopecia_areata_1169_jpg.rf.19e6a02e69e9e3a8a806cc85e399950f.jpg,Alopecia Areata,Alopecia Areata,0.939278,93.93,True,True
+alopecia_areata_1176_jpg.rf.2eb36db1bd7ca4b8ca0072e1ec70d383.jpg,Alopecia Areata,Alopecia Areata,0.912236,91.22,True,True
+alopecia_areata_1178_jpg.rf.b975cbee1fe509e62719b07209c39eb4.jpg,Alopecia Areata,Alopecia Areata,0.988125,98.81,True,True
+alopecia_areata_1187_jpg.rf.3f8fe4f048a6f31e0e86f5491356f20c.jpg,Alopecia Areata,Alopecia Areata,0.999183,99.92,True,True
+alopecia_areata_1200_jpg.rf.97e01b71db4c3369dfef3d17f07258ca.jpg,Alopecia Areata,Alopecia Areata,0.934108,93.41,True,True
+contact_dermatitis_0010_jpg.rf.9371265bcc1695b1bb06bf86fa30a7db.jpg,Contact Dermatitis,Contact Dermatitis,0.993417,99.34,True,True
+contact_dermatitis_0021_jpg.rf.9f73164e5c3720775860dee7ccdd3244.jpg,Contact Dermatitis,Contact Dermatitis,0.986054,98.61,True,True
+contact_dermatitis_0029_jpg.rf.179dccbf1db8db7ded12ccc0e0d39f41.jpg,Contact Dermatitis,Contact Dermatitis,0.99049,99.05,True,True
+contact_dermatitis_0041_jpg.rf.e18e9ecdcc7442e10673406eee3f1be4.jpg,Contact Dermatitis,Contact Dermatitis,0.998317,99.83,True,True
+contact_dermatitis_0047_jpg.rf.b71844f7a7c336b6596908088212bd05.jpg,Contact Dermatitis,Contact Dermatitis,0.998466,99.85,True,True
+contact_dermatitis_0055_jpg.rf.6addd212fc39867a4533997f1c253456.jpg,Contact Dermatitis,Contact Dermatitis,0.984613,98.46,True,True
+contact_dermatitis_0065_jpg.rf.bda92a16082688c6463e9bc255676684.jpg,Contact Dermatitis,Contact Dermatitis,0.99852,99.85,True,True
+contact_dermatitis_0069_jpg.rf.76cbd8323bf0b4d0f901de4c16277f12.jpg,Contact Dermatitis,Contact Dermatitis,0.999359,99.94,True,True
+contact_dermatitis_0073_jpg.rf.9d790b0a98a2aea21eed992023f8fe96.jpg,Contact Dermatitis,Contact Dermatitis,0.99909,99.91,True,True
+contact_dermatitis_0086_jpg.rf.a347f6a5ca5eb7167db7c85c8e42d6a7.jpg,Contact Dermatitis,Contact Dermatitis,0.995421,99.54,True,True
+contact_dermatitis_0113_jpg.rf.533f70132f0bdfeb58e625c80f741dc3.jpg,Contact Dermatitis,Contact Dermatitis,0.97773,97.77,True,True
+contact_dermatitis_0116_jpg.rf.006f474aa88be275205fcacce87dbf76.jpg,Contact Dermatitis,Contact Dermatitis,0.998724,99.87,True,True
+contact_dermatitis_0117_jpg.rf.6b9b73f695f3f17cca3d6ed491aee009.jpg,Contact Dermatitis,Contact Dermatitis,0.998076,99.81,True,True
+contact_dermatitis_0124_jpg.rf.37bdca237dc3c0ec5b259e421baf4db6.jpg,Contact Dermatitis,Contact Dermatitis,0.991774,99.18,True,True
+contact_dermatitis_0138_jpg.rf.c396c0026e9370bfd2b82c5e457727ba.jpg,Contact Dermatitis,Contact Dermatitis,0.999664,99.97,True,True
+contact_dermatitis_0142_jpg.rf.89e7adab91cac84d55bd490dc7211dd1.jpg,Contact Dermatitis,Contact Dermatitis,0.997776,99.78,True,True
+contact_dermatitis_0160_jpg.rf.a6513acdcd7261c6a58dcc6ade2eeab4.jpg,Contact Dermatitis,Contact Dermatitis,0.994466,99.45,True,True
+contact_dermatitis_0173_jpg.rf.6d2a7071f280befdd195d71b72e31ab0.jpg,Contact Dermatitis,Contact Dermatitis,0.992441,99.24,True,True
+contact_dermatitis_0182_jpg.rf.fc55d72b85e2c1fa66eb04f9d39f9cf9.jpg,Contact Dermatitis,Contact Dermatitis,0.94942,94.94,True,True
+contact_dermatitis_0189_jpg.rf.68d3e30f926f163e22ae2056aeecd35b.jpg,Contact Dermatitis,Contact Dermatitis,0.999498,99.95,True,True
+contact_dermatitis_0215_jpg.rf.e15231f2088cd4a95cae173f885d5523.jpg,Contact Dermatitis,Contact Dermatitis,0.998839,99.88,True,True
+contact_dermatitis_0221_jpg.rf.83d5e79d75d957b79f944ffa03ef7019.jpg,Contact Dermatitis,Contact Dermatitis,0.999374,99.94,True,True
+contact_dermatitis_0227_jpg.rf.cc98aace2101d8303e41e8314d86ff0d.jpg,Contact Dermatitis,Contact Dermatitis,0.991667,99.17,True,True
+contact_dermatitis_0228_jpg.rf.ffebf9c3f4e4b263256a2a871904b2aa.jpg,Contact Dermatitis,Contact Dermatitis,0.991678,99.17,True,True
+contact_dermatitis_0234_jpg.rf.bcf432b74300da84f4114e64fca16bce.jpg,Contact Dermatitis,Contact Dermatitis,0.988569,98.86,True,True
+contact_dermatitis_0242_jpg.rf.aa3db9ef66436cec7eaee84e68170c13.jpg,Contact Dermatitis,Contact Dermatitis,0.996657,99.67,True,True
+contact_dermatitis_0249_jpg.rf.7f81394d14f0e9958ae78b7561ca6eda.jpg,Contact Dermatitis,Contact Dermatitis,0.999535,99.95,True,True
+contact_dermatitis_0267_jpg.rf.20ee583e50146a96d312b3c173e84e9c.jpg,Contact Dermatitis,Contact Dermatitis,0.999256,99.93,True,True
+contact_dermatitis_0275_jpg.rf.8cdd1625b96b9778353fa642fcf9dc76.jpg,Contact Dermatitis,Contact Dermatitis,0.971905,97.19,True,True
+contact_dermatitis_0295_jpg.rf.ef6b5c6d5542df7368af8f2396d122e2.jpg,Contact Dermatitis,Contact Dermatitis,0.99767,99.77,True,True
+contact_dermatitis_0310_jpg.rf.19f4647978e09437440612360fdba472.jpg,Contact Dermatitis,Contact Dermatitis,0.99914,99.91,True,True
+contact_dermatitis_0328_jpg.rf.1453262643cbdf8ecb537d4a68a358b1.jpg,Contact Dermatitis,Contact Dermatitis,0.970824,97.08,True,True
+contact_dermatitis_0332_jpg.rf.592a30c73b92b59ff00b1d03a2410e2a.jpg,Contact Dermatitis,Contact Dermatitis,0.998608,99.86,True,True
+contact_dermatitis_0341_jpg.rf.a320707fbf3979ee3a7400a4fd9bd94f.jpg,Contact Dermatitis,Contact Dermatitis,0.997444,99.74,True,True
+contact_dermatitis_0347_jpg.rf.6b3b9c1249bd45dfc3257f3e9d47cac6.jpg,Contact Dermatitis,Contact Dermatitis,0.994756,99.48,True,True
+contact_dermatitis_0354_jpg.rf.e8d18bd2d8808ff86bc45625329928fc.jpg,Contact Dermatitis,Contact Dermatitis,0.999789,99.98,True,True
+contact_dermatitis_0379_jpg.rf.3b880f5902e5841ab595b7789eb465f3.jpg,Contact Dermatitis,Contact Dermatitis,0.999459,99.95,True,True
+contact_dermatitis_0388_jpg.rf.64051343ac4e6931f740ced9e9e7459d.jpg,Contact Dermatitis,Contact Dermatitis,0.961162,96.12,True,True
+contact_dermatitis_0412_jpg.rf.f2df9bbb15a600b1445232185d9197c9.jpg,Contact Dermatitis,Contact Dermatitis,0.931084,93.11,True,True
+contact_dermatitis_0441_jpg.rf.2e7a361611bfec7d356609e32790b64c.jpg,Contact Dermatitis,Contact Dermatitis,0.992628,99.26,True,True
+contact_dermatitis_0447_jpg.rf.e8a281a964e7b70137e40913e99efccd.jpg,Contact Dermatitis,Contact Dermatitis,0.999179,99.92,True,True
+contact_dermatitis_0452_jpg.rf.fbf8e6e92bb5295c7c87cc1b8403ba4c.jpg,Contact Dermatitis,Contact Dermatitis,0.990391,99.04,True,True
+contact_dermatitis_0465_jpg.rf.3f5dbaad0b5933cadc7022f032a2be9f.jpg,Contact Dermatitis,Contact Dermatitis,0.995501,99.55,True,True
+contact_dermatitis_0476_jpg.rf.9b2023b2bfe85c099f4d115f4ccbfa96.jpg,Contact Dermatitis,Contact Dermatitis,0.99888,99.89,True,True
+contact_dermatitis_0478_jpg.rf.3308bdfec43ee65d00a2f54887bba253.jpg,Contact Dermatitis,Contact Dermatitis,0.997527,99.75,True,True
+contact_dermatitis_0506_jpg.rf.8c1c22e77a2e4cba759d100e425bb45a.jpg,Contact Dermatitis,Contact Dermatitis,0.999887,99.99,True,True
+contact_dermatitis_0509_jpg.rf.171d7e802deae87860096977495178ae.jpg,Contact Dermatitis,Contact Dermatitis,0.999552,99.96,True,True
+contact_dermatitis_0513_jpg.rf.87d686fb17f1ef6dcb83fb181402f381.jpg,Contact Dermatitis,Contact Dermatitis,0.998011,99.8,True,True
+contact_dermatitis_0518_jpg.rf.6553610419d9d6728eb605b2b7679033.jpg,Contact Dermatitis,Contact Dermatitis,0.958084,95.81,True,True
+contact_dermatitis_0520_jpg.rf.4c1ccc0f5e7f2210421a1c370bbfc000.jpg,Contact Dermatitis,Contact Dermatitis,0.993561,99.36,True,True
+contact_dermatitis_0522_jpg.rf.a9f7b1ebd6e072ee8114655acfaa4261.jpg,Contact Dermatitis,Contact Dermatitis,0.999409,99.94,True,True
+contact_dermatitis_0523_jpg.rf.c3a8685391a532b640d8f7d7501b106c.jpg,Contact Dermatitis,Contact Dermatitis,0.998469,99.85,True,True
+contact_dermatitis_0526_jpg.rf.65dc4a58bab92407d15fbcea1cee14e8.jpg,Contact Dermatitis,Contact Dermatitis,0.965431,96.54,True,True
+contact_dermatitis_0528_jpg.rf.2a7f2f1fa30b96269752ca0c0925f2fd.jpg,Contact Dermatitis,Contact Dermatitis,0.999691,99.97,True,True
+contact_dermatitis_0532_jpg.rf.4911b63cb234735e2f470034c633b849.jpg,Contact Dermatitis,Contact Dermatitis,0.993264,99.33,True,True
+contact_dermatitis_0537_jpg.rf.0a721e67cae088caa13e6019f464307d.jpg,Contact Dermatitis,Contact Dermatitis,0.999641,99.96,True,True
+contact_dermatitis_0544_jpg.rf.5556b5e24ba0374e2049993b7ca85b9d.jpg,Contact Dermatitis,Contact Dermatitis,0.984001,98.4,True,True
+contact_dermatitis_0560_jpg.rf.9547ef5c5fffdbad27012c647d5cecbc.jpg,Contact Dermatitis,Contact Dermatitis,0.997377,99.74,True,True
+contact_dermatitis_0562_jpg.rf.94eed734bf8aa171d980baf1fa13eb88.jpg,Contact Dermatitis,Contact Dermatitis,0.998599,99.86,True,True
+contact_dermatitis_0578_jpg.rf.0010bcc25712e5bdf70e804d6441acf2.jpg,Contact Dermatitis,Contact Dermatitis,0.996274,99.63,True,True
+contact_dermatitis_0586_jpg.rf.5fa2fbb05757d948e0b02059f4a66182.jpg,Contact Dermatitis,Contact Dermatitis,0.99936,99.94,True,True
+contact_dermatitis_0591_jpg.rf.2bff3b528142d96cf80574e32505c557.jpg,Contact Dermatitis,Contact Dermatitis,0.999577,99.96,True,True
+contact_dermatitis_0600_jpg.rf.446998ea187074ab1e79f9ef11dc7c2d.jpg,Contact Dermatitis,Contact Dermatitis,0.997088,99.71,True,True
+contact_dermatitis_0615_jpg.rf.28e614a2ce511716de9b575ec43ddcd1.jpg,Contact Dermatitis,Contact Dermatitis,0.999056,99.91,True,True
+contact_dermatitis_0631_jpg.rf.a67d1a69745aac31ba93824f11062752.jpg,Contact Dermatitis,Contact Dermatitis,0.997246,99.72,True,True
+contact_dermatitis_0640_jpg.rf.cc73e5ccaeb75993f5878a66d1c985ff.jpg,Contact Dermatitis,Contact Dermatitis,0.99381,99.38,True,True
+contact_dermatitis_0654_jpg.rf.55c30336e0ed50074a365e6e1a07e2ee.jpg,Contact Dermatitis,Contact Dermatitis,0.995667,99.57,True,True
+contact_dermatitis_0662_jpg.rf.ad152d7d5bd5ca21cab9efe34b564b19.jpg,Contact Dermatitis,Contact Dermatitis,0.999841,99.98,True,True
+contact_dermatitis_0672_jpg.rf.98b6f3ebe59b6413df7f2a7bb51092f8.jpg,Contact Dermatitis,Contact Dermatitis,0.991143,99.11,True,True
+contact_dermatitis_0682_jpg.rf.0bcd497a769d1e78035e91c937cdd943.jpg,Contact Dermatitis,Contact Dermatitis,0.996852,99.69,True,True
+contact_dermatitis_0688_jpg.rf.1a34782acc409a21e5397a031ce4478b.jpg,Contact Dermatitis,Contact Dermatitis,0.999081,99.91,True,True
+contact_dermatitis_0724_jpg.rf.36f21318bc5ab8d9e05f6e20dbcf00c2.jpg,Contact Dermatitis,Contact Dermatitis,0.993364,99.34,True,True
+contact_dermatitis_0746_jpg.rf.8638e4821392c5deaf6fd05db678b597.jpg,Contact Dermatitis,Contact Dermatitis,0.992742,99.27,True,True
+contact_dermatitis_0749_jpg.rf.9f84db26e5a2a9eaddb569e6283a5261.jpg,Contact Dermatitis,Contact Dermatitis,0.987886,98.79,True,True
+contact_dermatitis_0756_jpg.rf.d2e6f4e8efe06c4361e961fc4e680007.jpg,Contact Dermatitis,Contact Dermatitis,0.995416,99.54,True,True
+contact_dermatitis_0769_jpg.rf.3f5463efa85a8de38d7ab6f653d7c81f.jpg,Contact Dermatitis,Contact Dermatitis,0.997758,99.78,True,True
+contact_dermatitis_0770_jpg.rf.0d0228bdc84fc345f284305469f4d815.jpg,Contact Dermatitis,Contact Dermatitis,0.99405,99.41,True,True
+contact_dermatitis_0777_jpg.rf.d1bac9f0638bcfa99d24b19341bab7fb.jpg,Contact Dermatitis,Contact Dermatitis,0.9998,99.98,True,True
+contact_dermatitis_0789_jpg.rf.7420a3de06b073d198943616453af6ea.jpg,Contact Dermatitis,Contact Dermatitis,0.995938,99.59,True,True
+contact_dermatitis_0795_jpg.rf.ce5e0afa92eb8134c6cd113ef3a5f6a1.jpg,Contact Dermatitis,Contact Dermatitis,0.997507,99.75,True,True
+contact_dermatitis_0801_jpg.rf.32c6b2691df095a1f89fda7dd245930d.jpg,Contact Dermatitis,Contact Dermatitis,0.999748,99.97,True,True
+contact_dermatitis_0825_jpg.rf.6d4d44dbc91b4036bf4d2ea54513ad37.jpg,Contact Dermatitis,Contact Dermatitis,0.957365,95.74,True,True
+contact_dermatitis_0834_jpg.rf.205bb3d64a729b615ff1586dbf63ea05.jpg,Contact Dermatitis,Contact Dermatitis,0.999592,99.96,True,True
+contact_dermatitis_0839_jpg.rf.74b225235a0083d053a7815009f0a210.jpg,Contact Dermatitis,Contact Dermatitis,0.996331,99.63,True,True
+contact_dermatitis_0851_jpg.rf.e0c190b0e2e28ee6c71e184d591cc36f.jpg,Contact Dermatitis,Contact Dermatitis,0.997593,99.76,True,True
+contact_dermatitis_0852_jpg.rf.fc8aca67be0c780c114f6cde29fdbbb8.jpg,Contact Dermatitis,Contact Dermatitis,0.982873,98.29,True,True
+contact_dermatitis_0857_jpg.rf.5e06a50f4aeaeab6d459c28909c2fd34.jpg,Contact Dermatitis,Contact Dermatitis,0.997554,99.76,True,True
+contact_dermatitis_0876_jpg.rf.f29108ef2a9a3349199f276a8072162c.jpg,Contact Dermatitis,Contact Dermatitis,0.99916,99.92,True,True
+contact_dermatitis_0904_jpg.rf.bd617bc4bc50c4857f12d99c7a60b77f.jpg,Contact Dermatitis,Contact Dermatitis,0.991098,99.11,True,True
+contact_dermatitis_0912_jpg.rf.d4d706bde02819d1e4da20b70ca948bb.jpg,Contact Dermatitis,Contact Dermatitis,0.998662,99.87,True,True
+contact_dermatitis_0929_jpg.rf.d628f9e30a69f3700a0e6bd4cd1f4af8.jpg,Contact Dermatitis,Contact Dermatitis,0.999352,99.94,True,True
+contact_dermatitis_0932_jpg.rf.4f3c8d9697859838adc553576958c3c1.jpg,Contact Dermatitis,Contact Dermatitis,0.964318,96.43,True,True
+contact_dermatitis_0934_jpg.rf.91cc1d6f64a19036c7fafeb8b66bc633.jpg,Contact Dermatitis,Contact Dermatitis,0.996939,99.69,True,True
+contact_dermatitis_0942_jpg.rf.5ee1c484abb2f8347663db753d3eb95d.jpg,Contact Dermatitis,Contact Dermatitis,0.9854,98.54,True,True
+contact_dermatitis_0948_jpg.rf.1d92194213cd7b7a2b81f6495d2da976.jpg,Contact Dermatitis,Contact Dermatitis,0.998865,99.89,True,True
+contact_dermatitis_0953_jpg.rf.4dc16486a1e344094c5af9fe185671c9.jpg,Contact Dermatitis,Contact Dermatitis,0.999811,99.98,True,True
+contact_dermatitis_0959_jpg.rf.811fa679edf8302be96ee020bb859699.jpg,Contact Dermatitis,Contact Dermatitis,0.994898,99.49,True,True
+contact_dermatitis_0966_jpg.rf.25da24230c11324ba27675eb49234fcb.jpg,Contact Dermatitis,Contact Dermatitis,0.993689,99.37,True,True
+contact_dermatitis_0970_jpg.rf.84027791e84fba045a819e1ad38a24ce.jpg,Contact Dermatitis,Contact Dermatitis,0.998757,99.88,True,True
+contact_dermatitis_0973_jpg.rf.4fa07cdb006b2242f6c7c792b91b7665.jpg,Contact Dermatitis,Contact Dermatitis,0.999539,99.95,True,True
+contact_dermatitis_0980_jpg.rf.f43addc740f76692c849fb4ff40fd4ea.jpg,Contact Dermatitis,Contact Dermatitis,0.999818,99.98,True,True
+contact_dermatitis_0983_jpg.rf.1359d32f3a8afd8069828bfcf70d9bc6.jpg,Contact Dermatitis,Contact Dermatitis,0.997817,99.78,True,True
+contact_dermatitis_0990_jpg.rf.ccfcaccddc4b116418a2b1f9bdaf6f33.jpg,Contact Dermatitis,Contact Dermatitis,0.999788,99.98,True,True
+contact_dermatitis_1018_jpg.rf.1be1dc1c3b34260608654c3610460b5a.jpg,Contact Dermatitis,Contact Dermatitis,0.999557,99.96,True,True
+contact_dermatitis_1025_jpg.rf.5ba41d5b689a3c17d0684707f23090ef.jpg,Contact Dermatitis,Contact Dermatitis,0.996481,99.65,True,True
+contact_dermatitis_1033_jpg.rf.2e5a2cefa62669f3d9a58bbd347bbac3.jpg,Contact Dermatitis,Contact Dermatitis,0.994264,99.43,True,True
+contact_dermatitis_1037_jpg.rf.c8e9bc90e65ca1213fac7105e1817a36.jpg,Contact Dermatitis,Contact Dermatitis,0.999058,99.91,True,True
+contact_dermatitis_1050_jpg.rf.28f848096859940021fe7e46979aeae7.jpg,Contact Dermatitis,Contact Dermatitis,0.998763,99.88,True,True
+contact_dermatitis_1061_jpg.rf.20670300127870eea6137c1eaa9cfde9.jpg,Contact Dermatitis,Contact Dermatitis,0.991233,99.12,True,True
+contact_dermatitis_1070_jpg.rf.e9d4b1acd79b44db4a2087ccd8264035.jpg,Contact Dermatitis,Contact Dermatitis,0.997602,99.76,True,True
+contact_dermatitis_1075_jpg.rf.3d81345db7571bbe1bbccd26dde2b5ce.jpg,Contact Dermatitis,Contact Dermatitis,0.997233,99.72,True,True
+contact_dermatitis_1120_jpg.rf.6047af2438993c8a4bcd930230c0cd01.jpg,Contact Dermatitis,Contact Dermatitis,0.998618,99.86,True,True
+contact_dermatitis_1148_jpg.rf.10da763f947a89e219db6c66e3f9d04e.jpg,Contact Dermatitis,Contact Dermatitis,0.986557,98.66,True,True
+contact_dermatitis_1154_jpg.rf.2323bfe2aa09701dd93dca7171ea8941.jpg,Contact Dermatitis,Contact Dermatitis,0.963066,96.31,True,True
+contact_dermatitis_1155_jpg.rf.961b4c35b3464ce1798bad10ba3b7d48.jpg,Contact Dermatitis,Contact Dermatitis,0.973118,97.31,True,True
+contact_dermatitis_1157_jpg.rf.4573d28c839e4270d7b44bf08055b5d3.jpg,Contact Dermatitis,Contact Dermatitis,0.997937,99.79,True,True
+contact_dermatitis_1175_jpg.rf.eb459b8544040229dd0ef03ca6bfd838.jpg,Contact Dermatitis,Contact Dermatitis,0.997042,99.7,True,True
+contact_dermatitis_1186_jpg.rf.c5cf7b6d74304545060488325e64aad9.jpg,Contact Dermatitis,Contact Dermatitis,0.998141,99.81,True,True
+contact_dermatitis_1191_jpg.rf.038ff182c75464f14796b1ffc08bde6e.jpg,Contact Dermatitis,Contact Dermatitis,0.99826,99.83,True,True
+contact_dermatitis_1195_jpg.rf.e8046b61178a9ac003d355e41b9966c1.jpg,Contact Dermatitis,Contact Dermatitis,0.997824,99.78,True,True
+folliculitis_0013_jpg.rf.d14447327aa84a02db201726a0000778.jpg,Folliculitis,Folliculitis,0.999504,99.95,True,True
+folliculitis_0016_jpg.rf.4e243806a570f4c74300d1a91f32946e.jpg,Folliculitis,Folliculitis,0.999127,99.91,True,True
+folliculitis_0017_jpg.rf.72007b86d91ff7f06dda62d444f340a5.jpg,Folliculitis,Folliculitis,0.99987,99.99,True,True
+folliculitis_0033_jpg.rf.e73752393889985d48f414647423215c.jpg,Folliculitis,Folliculitis,0.99985,99.98,True,True
+folliculitis_0046_jpg.rf.ee0617fd908abfad0b41860cd0589a39.jpg,Folliculitis,Folliculitis,0.998664,99.87,True,True
+folliculitis_0064_jpg.rf.381edcbafc7bdaf3e93474c349cc2fbd.jpg,Folliculitis,Folliculitis,0.999093,99.91,True,True
+folliculitis_0081_jpg.rf.a643b0b3ee605d3e41cef67fdbc210da.jpg,Folliculitis,Folliculitis,0.999958,100.0,True,True
+folliculitis_0093_jpg.rf.6311a1f853fd7da2289927d720b8ade5.jpg,Folliculitis,Folliculitis,0.995161,99.52,True,True
+folliculitis_0100_jpg.rf.f9f8ae747cea4eefab32e4e4177e0b5a.jpg,Folliculitis,Folliculitis,0.998674,99.87,True,True
+folliculitis_0109_jpg.rf.1135a94ce8bc961b510f9032895785ae.jpg,Folliculitis,Folliculitis,0.999255,99.93,True,True
+folliculitis_0140_jpg.rf.5492ac9c9b77bf0a20bc892aaf4b8592.jpg,Folliculitis,Folliculitis,0.999317,99.93,True,True
+folliculitis_0155_jpg.rf.e5aa22ae7231429be0e9ae3a5f2b39e8.jpg,Folliculitis,Folliculitis,0.999977,100.0,True,True
+folliculitis_0162_jpg.rf.32cd1625cbeb2a12a756187b75cd5683.jpg,Folliculitis,Folliculitis,0.998646,99.86,True,True
+folliculitis_0169_jpg.rf.7a9849315e1f098224d686cd5f167a0e.jpg,Folliculitis,Folliculitis,0.999018,99.9,True,True
+folliculitis_0188_jpg.rf.d5abfa6b1361dbba12a3dc43f0e2f12f.jpg,Folliculitis,Folliculitis,0.999337,99.93,True,True
+folliculitis_0200_jpg.rf.43b248c68615f099a9286babb13bbd44.jpg,Folliculitis,Folliculitis,0.999764,99.98,True,True
+folliculitis_0213_jpg.rf.166c3b759c8bdf553511784c3cea3550.jpg,Folliculitis,Folliculitis,0.999929,99.99,True,True
+folliculitis_0229_jpg.rf.27980802e14293a5542a023900886642.jpg,Folliculitis,Folliculitis,0.999953,100.0,True,True
+folliculitis_0242_jpg.rf.3376e8e003c7a56d4b89e8504235faa6.jpg,Folliculitis,Folliculitis,0.999116,99.91,True,True
+folliculitis_0243_jpg.rf.a0ca48c276e56874df92950481c03151.jpg,Folliculitis,Folliculitis,0.99914,99.91,True,True
+folliculitis_0253_jpg.rf.d47690db35937a5f570cc218c07878ea.jpg,Folliculitis,Folliculitis,0.999138,99.91,True,True
+folliculitis_0262_jpg.rf.4b372f3cab27478700646aff8f5c529c.jpg,Folliculitis,Folliculitis,0.999946,99.99,True,True
+folliculitis_0275_jpg.rf.d7f3b1a0efb4db00964f24b010a0a071.jpg,Folliculitis,Folliculitis,0.999426,99.94,True,True
+folliculitis_0281_jpg.rf.500b283ccba600803c1be5d65f4539ce.jpg,Folliculitis,Folliculitis,0.998924,99.89,True,True
+folliculitis_0298_jpg.rf.035fd46c540e041334659477c0c5cff0.jpg,Folliculitis,Folliculitis,0.998316,99.83,True,True
+folliculitis_0342_jpg.rf.6da9a504ba2da13c248898dd8e512db0.jpg,Folliculitis,Folliculitis,0.999269,99.93,True,True
+folliculitis_0343_jpg.rf.28827ab9076e5909e34236c2ecdcb3a7.jpg,Folliculitis,Folliculitis,0.999832,99.98,True,True
+folliculitis_0352_jpg.rf.1aff6cbe54f98f372638b3369a1c4ada.jpg,Folliculitis,Folliculitis,0.993614,99.36,True,True
+folliculitis_0356_jpg.rf.575525f02f7b59d7e55cf8c91fd388e8.jpg,Folliculitis,Folliculitis,0.999976,100.0,True,True
+folliculitis_0359_jpg.rf.bf9e2c760c4e69cf412d85fa9f85da32.jpg,Folliculitis,Folliculitis,0.998551,99.86,True,True
+folliculitis_0361_jpg.rf.dd0a92375de0257ed70536b269227ec1.jpg,Folliculitis,Folliculitis,0.998509,99.85,True,True
+folliculitis_0366_jpg.rf.24dc75f12f11a41524b2394106ab35bd.jpg,Folliculitis,Folliculitis,0.997803,99.78,True,True
+folliculitis_0383_jpg.rf.53ef627ba831a0ce1d331eb4d7fb987f.jpg,Folliculitis,Folliculitis,0.999943,99.99,True,True
+folliculitis_0388_jpg.rf.33467481d9ca9599dc57f50582193c63.jpg,Folliculitis,Folliculitis,0.998812,99.88,True,True
+folliculitis_0392_jpg.rf.29396bb248854d42b61830e2f1b9320a.jpg,Folliculitis,Folliculitis,0.999906,99.99,True,True
+folliculitis_0393_jpg.rf.51f7616755acd888dbec81587a5934c9.jpg,Folliculitis,Folliculitis,0.999884,99.99,True,True
+folliculitis_0402_jpg.rf.479d83cad3755d9a195a6708f1355287.jpg,Folliculitis,Folliculitis,0.998644,99.86,True,True
+folliculitis_0404_jpg.rf.9e0171ac67a4aefdad694abd75b0ceeb.jpg,Folliculitis,Folliculitis,0.999337,99.93,True,True
+folliculitis_0423_jpg.rf.39b6cad169bb8ecfc27c76c262bb0922.jpg,Folliculitis,Folliculitis,0.999935,99.99,True,True
+folliculitis_0430_jpg.rf.69d90d439300276e36611d11b4e7bc25.jpg,Folliculitis,Folliculitis,0.999853,99.99,True,True
+folliculitis_0441_jpg.rf.80e0081c5e611da88ff0f5a1b75346eb.jpg,Folliculitis,Folliculitis,0.999954,100.0,True,True
+folliculitis_0476_jpg.rf.8002107d2fae0875d53b43c4a130e042.jpg,Folliculitis,Folliculitis,0.999982,100.0,True,True
+folliculitis_0504_jpg.rf.03a99bc1658ae40362e58116292692ae.jpg,Folliculitis,Folliculitis,0.999792,99.98,True,True
+folliculitis_0505_jpg.rf.9477071e3306ab571f851ef29f967e0b.jpg,Folliculitis,Folliculitis,0.999793,99.98,True,True
+folliculitis_0506_jpg.rf.27b695c92a8464a464ec2767f51b8443.jpg,Folliculitis,Folliculitis,0.999957,100.0,True,True
+folliculitis_0514_jpg.rf.e843bd30090b2293d0c45add58a5831c.jpg,Folliculitis,Folliculitis,0.999727,99.97,True,True
+folliculitis_0526_jpg.rf.188db28908b327a9637ad841d9b8fedc.jpg,Folliculitis,Folliculitis,0.999896,99.99,True,True
+folliculitis_0560_jpg.rf.aa1354f11e8c6bc50f46b18095137131.jpg,Folliculitis,Folliculitis,0.998242,99.82,True,True
+folliculitis_0576_jpg.rf.724bcd00d3e98cd23a0f2cff3715fc07.jpg,Folliculitis,Folliculitis,0.996889,99.69,True,True
+folliculitis_0577_jpg.rf.6d5cd6fdee5cf58fe0b2a6a4200dc5b0.jpg,Folliculitis,Folliculitis,0.995711,99.57,True,True
+folliculitis_0578_jpg.rf.090f15406217803d9049bf966da27b26.jpg,Folliculitis,Folliculitis,0.999737,99.97,True,True
+folliculitis_0579_jpg.rf.eb14e71f80bb3e7b500fb35eaebb5efa.jpg,Folliculitis,Folliculitis,0.999396,99.94,True,True
+folliculitis_0580_jpg.rf.15dca5e61c399fd9dd7297b1b92f2b7f.jpg,Folliculitis,Folliculitis,0.999934,99.99,True,True
+folliculitis_0596_jpg.rf.0ddacbcceef26e76f01ba743a3da4178.jpg,Folliculitis,Folliculitis,0.999865,99.99,True,True
+folliculitis_0601_jpg.rf.7c25e55c830c713a3254d9230c405db3.jpg,Folliculitis,Folliculitis,0.997994,99.8,True,True
+folliculitis_0610_jpg.rf.f6aa0c1a7b3819629e6a37c4e1dafa63.jpg,Folliculitis,Folliculitis,0.999293,99.93,True,True
+folliculitis_0612_jpg.rf.27faaf0979318f983a9ea92a1c5c7791.jpg,Folliculitis,Folliculitis,0.983281,98.33,True,True
+folliculitis_0613_jpg.rf.271a448957053336b1fa44f1dc8d26b7.jpg,Folliculitis,Folliculitis,0.998967,99.9,True,True
+folliculitis_0627_jpg.rf.79131e99a819b71bd7b4b7febbc22e21.jpg,Folliculitis,Folliculitis,0.999511,99.95,True,True
+folliculitis_0637_jpg.rf.62b9beac703f5c9a64e3e302cdc1de4a.jpg,Folliculitis,Folliculitis,0.999725,99.97,True,True
+folliculitis_0646_jpg.rf.f35ba366ae9a76f1b6ccf0d37126ef29.jpg,Folliculitis,Folliculitis,0.999779,99.98,True,True
+folliculitis_0663_jpg.rf.af32d35649f3af1f68e6ca2995520c5c.jpg,Folliculitis,Folliculitis,0.999766,99.98,True,True
+folliculitis_0664_jpg.rf.e2786f38f9d3bd8933fd718f3975ccc7.jpg,Folliculitis,Folliculitis,0.999628,99.96,True,True
+folliculitis_0666_jpg.rf.d74d217612448fef7a89694610404dc9.jpg,Folliculitis,Folliculitis,0.99932,99.93,True,True
+folliculitis_0678_jpg.rf.5d213f5fd4617596b5b31c27574ae1de.jpg,Folliculitis,Folliculitis,0.999969,100.0,True,True
+folliculitis_0688_jpg.rf.cb5ed3f78c5ecf2f07edd743ed96b9b4.jpg,Folliculitis,Folliculitis,0.999725,99.97,True,True
+folliculitis_0711_jpg.rf.595476c29e5ef142b1ec87d1a9b20c04.jpg,Folliculitis,Folliculitis,0.998377,99.84,True,True
+folliculitis_0721_jpg.rf.e9ca8308a63eadbb8fc96f0abb645991.jpg,Folliculitis,Folliculitis,0.999691,99.97,True,True
+folliculitis_0723_jpg.rf.5bf7c480e92654b7e421a44e13041e04.jpg,Folliculitis,Folliculitis,0.999502,99.95,True,True
+folliculitis_0734_jpg.rf.8a6f5415349969d1a55229d6fa156492.jpg,Folliculitis,Folliculitis,0.999848,99.98,True,True
+folliculitis_0745_jpg.rf.e055e5c731ba2897ae7d26d1e6bc59d6.jpg,Folliculitis,Folliculitis,0.997832,99.78,True,True
+folliculitis_0753_jpg.rf.a15ed2308104af8003f1cb332af6756d.jpg,Folliculitis,Folliculitis,0.999585,99.96,True,True
+folliculitis_0758_jpg.rf.ad3fb7111ac56f6bb8a4ee522e74ee64.jpg,Folliculitis,Folliculitis,0.999905,99.99,True,True
+folliculitis_0760_jpg.rf.2f9031c8d1a386da5c859741e09dd4bb.jpg,Folliculitis,Folliculitis,0.999595,99.96,True,True
+folliculitis_0763_jpg.rf.57a6c12a252303a1de49ac8371423379.jpg,Folliculitis,Folliculitis,0.999755,99.98,True,True
+folliculitis_0770_jpg.rf.3e65dc7a049d6728c46d1bcf546dc7f9.jpg,Folliculitis,Folliculitis,0.990777,99.08,True,True
+folliculitis_0780_jpg.rf.a3edcc609bcd0a6b49dc7f94f4210bc7.jpg,Folliculitis,Folliculitis,0.99968,99.97,True,True
+folliculitis_0795_jpg.rf.f39a5870f13af5adc015b4236e4689bd.jpg,Folliculitis,Folliculitis,0.999985,100.0,True,True
+folliculitis_0799_jpg.rf.7cc11e74cd002ebdc06cfff887d31cf6.jpg,Folliculitis,Folliculitis,0.999854,99.99,True,True
+folliculitis_0803_jpg.rf.19f48ac83834a863bb7840bd55df3e21.jpg,Folliculitis,Folliculitis,0.999501,99.95,True,True
+folliculitis_0820_jpg.rf.6fa77a0ee3db8c38e0f7d6234615c01b.jpg,Folliculitis,Folliculitis,0.999075,99.91,True,True
+folliculitis_0831_jpg.rf.2fad95b38f6f6c775d2b851ca4bc5ab5.jpg,Folliculitis,Folliculitis,0.99894,99.89,True,True
+folliculitis_0856_jpg.rf.c71ccd74f5455e239a0ea03c9b250f20.jpg,Folliculitis,Folliculitis,0.998701,99.87,True,True
+folliculitis_0869_jpg.rf.f095adda7365ca1f53f38d4c5d41e7ca.jpg,Folliculitis,Folliculitis,0.999297,99.93,True,True
+folliculitis_0885_jpg.rf.f4193e969665b18e8b78610435dcdd4a.jpg,Folliculitis,Folliculitis,0.999591,99.96,True,True
+folliculitis_0888_jpg.rf.6122930af5a177a3e72853a172ad4c62.jpg,Folliculitis,Folliculitis,0.999855,99.99,True,True
+folliculitis_0896_jpg.rf.797caa52ec81ed0f45a13977d1e406f2.jpg,Folliculitis,Folliculitis,0.99957,99.96,True,True
+folliculitis_0900_jpg.rf.56cf1853e03f7dcc749e1ac87c07ba76.jpg,Folliculitis,Folliculitis,0.999945,99.99,True,True
+folliculitis_0901_jpg.rf.7d9bb71e8d6312332200db278560b779.jpg,Folliculitis,Folliculitis,0.999939,99.99,True,True
+folliculitis_0912_jpg.rf.844155ab9bc265af2a96d4ab0e833e5a.jpg,Folliculitis,Folliculitis,0.999227,99.92,True,True
+folliculitis_0916_jpg.rf.87d04fa90a7935f6e7c3d136f1e24f1c.jpg,Folliculitis,Folliculitis,0.999926,99.99,True,True
+folliculitis_0930_jpg.rf.4a239341eaa30741752f46cdee2b28e0.jpg,Folliculitis,Folliculitis,0.999991,100.0,True,True
+folliculitis_0945_jpg.rf.e39dd360b294d0ca486016e241a2734c.jpg,Folliculitis,Folliculitis,0.999917,99.99,True,True
+folliculitis_0973_jpg.rf.6889e788444fd4eab61ac8f53d5d5682.jpg,Folliculitis,Folliculitis,0.999762,99.98,True,True
+folliculitis_0981_jpg.rf.73217379ae6b8e0491bb1b54e62bea3b.jpg,Folliculitis,Folliculitis,0.999695,99.97,True,True
+folliculitis_0996_jpg.rf.21c4dff80ce49c0f4138928de1f7c89b.jpg,Folliculitis,Folliculitis,0.999816,99.98,True,True
+folliculitis_1003_jpg.rf.49d3c83f64183704069e51f7e792a1cf.jpg,Folliculitis,Folliculitis,0.999926,99.99,True,True
+folliculitis_1019_jpg.rf.93477cc0ffb8c5e41f142ebeea4ef688.jpg,Folliculitis,Folliculitis,0.999963,100.0,True,True
+folliculitis_1026_jpg.rf.fc630728822ef6a6a0a23dbc7ddc9cbb.jpg,Folliculitis,Folliculitis,0.996617,99.66,True,True
+folliculitis_1029_jpg.rf.13720d722e22d9a54299ef4c67d63a09.jpg,Folliculitis,Folliculitis,0.993424,99.34,True,True
+folliculitis_1034_jpg.rf.26fb57e09f853038fc5a8bd0b7db4047.jpg,Folliculitis,Folliculitis,0.990083,99.01,True,True
+folliculitis_1039_jpg.rf.3c65325d24b4b49f89c1e2805864680a.jpg,Folliculitis,Folliculitis,0.994629,99.46,True,True
+folliculitis_1042_jpg.rf.9e85d2643e1692b89ac939f302a6ceec.jpg,Folliculitis,Folliculitis,0.991773,99.18,True,True
+folliculitis_1043_jpg.rf.92aa5e9caee9094ce94f32bd796bdd5a.jpg,Folliculitis,Folliculitis,0.999879,99.99,True,True
+folliculitis_1047_jpg.rf.42eb844f64975ae09cc73ce0a3269a50.jpg,Folliculitis,Folliculitis,0.999995,100.0,True,True
+folliculitis_1049_jpg.rf.8f8fe80999ebca9cee3dc3fc3dba16be.jpg,Folliculitis,Folliculitis,0.999963,100.0,True,True
+folliculitis_1053_jpg.rf.f652bc9305f05741984d831d102c1197.jpg,Folliculitis,Folliculitis,0.99986,99.99,True,True
+folliculitis_1071_jpg.rf.0914d88fbe1c82412ed3a6fd83a68bc8.jpg,Folliculitis,Folliculitis,0.999759,99.98,True,True
+folliculitis_1086_jpg.rf.2313b8bfc89f2c063fa038f1442cdc9c.jpg,Folliculitis,Folliculitis,0.99997,100.0,True,True
+folliculitis_1101_jpg.rf.84ee7f1633a7e909edede45abbb3a6b8.jpg,Folliculitis,Folliculitis,0.996795,99.68,True,True
+folliculitis_1102_jpg.rf.f4081b3d67e74156ccfc5208e4c4a74f.jpg,Folliculitis,Folliculitis,0.999867,99.99,True,True
+folliculitis_1105_jpg.rf.124f17d0b73d381034288c03a8a27f59.jpg,Folliculitis,Folliculitis,0.99993,99.99,True,True
+folliculitis_1109_jpg.rf.094ab0301527d7a38609801358735238.jpg,Folliculitis,Folliculitis,0.999828,99.98,True,True
+folliculitis_1122_jpg.rf.cc4550174d4b28c48933bac81a629ed8.jpg,Folliculitis,Folliculitis,0.999843,99.98,True,True
+folliculitis_1134_jpg.rf.c69c951adc73f52d2e42f6f9b7173518.jpg,Folliculitis,Folliculitis,0.999946,99.99,True,True
+folliculitis_1147_jpg.rf.503e8933b54d2dd21a1c151ab53f2bc1.jpg,Folliculitis,Folliculitis,0.996316,99.63,True,True
+folliculitis_1157_jpg.rf.f9b75270144a9cea3b1615441a142fcd.jpg,Folliculitis,Folliculitis,0.999978,100.0,True,True
+folliculitis_1161_jpg.rf.d187fd5e77379eb7cc616560ea6eca3d.jpg,Folliculitis,Folliculitis,0.999914,99.99,True,True
+folliculitis_1162_jpg.rf.d841a89f63ae21ffb2a5cba79f0da7b3.jpg,Folliculitis,Folliculitis,0.998199,99.82,True,True
+folliculitis_1189_jpg.rf.8e4b378b5c9d397b1904574f4c026eed.jpg,Folliculitis,Folliculitis,0.999859,99.99,True,True
+lichen_planus_0004_jpg.rf.1809397e307a92efe8eb5187aa5bc513.jpg,Lichen Planus,Lichen Planus,0.99985,99.98,True,True
+lichen_planus_0021_jpg.rf.e26212fad4876c92dc33d168edec4d78.jpg,Lichen Planus,Lichen Planus,0.999921,99.99,True,True
+lichen_planus_0032_jpg.rf.9a0bb8fdd664fef92f9557e6590f453d.jpg,Lichen Planus,Lichen Planus,0.999754,99.98,True,True
+lichen_planus_0033_jpg.rf.234353c93413206e035561faa954f088.jpg,Lichen Planus,Lichen Planus,0.997267,99.73,True,True
+lichen_planus_0054_jpg.rf.c0a6c4500f2ab0b191a997bb181ca6f8.jpg,Lichen Planus,Lichen Planus,0.999902,99.99,True,True
+lichen_planus_0063_jpg.rf.e0edd1b78e6b15a24522f6c5b459917e.jpg,Lichen Planus,Lichen Planus,0.997763,99.78,True,True
+lichen_planus_0078_jpg.rf.e8820583e3001f8b97af08bd6100b5e5.jpg,Lichen Planus,Lichen Planus,0.999892,99.99,True,True
+lichen_planus_0115_jpg.rf.8c02134c1fd9108ff4555b30f27fbff8.jpg,Lichen Planus,Lichen Planus,0.9894,98.94,True,True
+lichen_planus_0119_jpg.rf.f1cc663f4192f86bd67c7d84273fe8a6.jpg,Lichen Planus,Lichen Planus,0.99967,99.97,True,True
+lichen_planus_0133_jpg.rf.abd529dd00048bfe20304101902411bf.jpg,Lichen Planus,Lichen Planus,0.998347,99.83,True,True
+lichen_planus_0137_jpg.rf.f05db45280c2f5744dfa35699247a0ca.jpg,Lichen Planus,Lichen Planus,0.997683,99.77,True,True
+lichen_planus_0139_jpg.rf.38076e9b1a6dbefe41fd303d25309604.jpg,Lichen Planus,Lichen Planus,0.9996,99.96,True,True
+lichen_planus_0146_jpg.rf.8611e9edbd59664fa91973eec2758ed2.jpg,Lichen Planus,Lichen Planus,0.995715,99.57,True,True
+lichen_planus_0147_jpg.rf.90358460fb8e114b1fb51b1f86b9d28a.jpg,Lichen Planus,Lichen Planus,0.999789,99.98,True,True
+lichen_planus_0177_jpg.rf.d207185143040a2c449f7f5b57204577.jpg,Lichen Planus,Lichen Planus,0.986564,98.66,True,True
+lichen_planus_0189_jpg.rf.69e0d41f84a8cfd88b7ac73778ea0767.jpg,Lichen Planus,Lichen Planus,0.915043,91.5,True,True
+lichen_planus_0192_jpg.rf.37601da7ad3a1bba8f8a072a62f2ff01.jpg,Lichen Planus,Lichen Planus,0.999919,99.99,True,True
+lichen_planus_0195_jpg.rf.ca94c09e2ca0c6cb1dc0fe4840420a8e.jpg,Lichen Planus,Lichen Planus,0.996946,99.69,True,True
+lichen_planus_0204_jpg.rf.c88cf8f6a3240381910d4fe194f8837e.jpg,Lichen Planus,Lichen Planus,0.996836,99.68,True,True
+lichen_planus_0230_jpg.rf.b8920f7bcbc63003e99717e57db8046d.jpg,Lichen Planus,Lichen Planus,0.999927,99.99,True,True
+lichen_planus_0231_jpg.rf.c6a49687bb7297d953e78fc7bcdd39d0.jpg,Lichen Planus,Lichen Planus,0.999882,99.99,True,True
+lichen_planus_0234_jpg.rf.46f7f77876004aa31da254240ae58160.jpg,Lichen Planus,Lichen Planus,0.991802,99.18,True,True
+lichen_planus_0258_jpg.rf.7161521b43ceb36aa07e9f8f7165940f.jpg,Lichen Planus,Lichen Planus,0.999422,99.94,True,True
+lichen_planus_0268_jpg.rf.f13e254ec0e05b2afd2a3d8bf617e91c.jpg,Lichen Planus,Lichen Planus,0.953966,95.4,True,True
+lichen_planus_0282_jpg.rf.cbdd3746af9bb02bb2b99ae86b213264.jpg,Lichen Planus,Lichen Planus,0.999819,99.98,True,True
+lichen_planus_0295_jpg.rf.dab5b2073e585c866e07a5ce696cebef.jpg,Lichen Planus,Lichen Planus,0.989189,98.92,True,True
+lichen_planus_0300_jpg.rf.207787005d9849a55d02c5c187491b8d.jpg,Lichen Planus,Lichen Planus,0.999727,99.97,True,True
+lichen_planus_0303_jpg.rf.6c7e2f05d712c7a3007e115799336bf5.jpg,Lichen Planus,Lichen Planus,0.999345,99.93,True,True
+lichen_planus_0306_jpg.rf.03bba1772ddf3b1c212958522835c6f1.jpg,Lichen Planus,Lichen Planus,0.999953,100.0,True,True
+lichen_planus_0312_jpg.rf.7f2082d19de62bd5ee6022b8485f4a1a.jpg,Lichen Planus,Lichen Planus,0.999811,99.98,True,True
+lichen_planus_0320_jpg.rf.601224609efe5d1753f387da8a50ae35.jpg,Lichen Planus,Lichen Planus,0.973417,97.34,True,True
+lichen_planus_0324_jpg.rf.c3aa98968e57a8dc8ef397c869ada7c5.jpg,Lichen Planus,Lichen Planus,0.965876,96.59,True,True
+lichen_planus_0344_jpg.rf.fb43e9272158b5b3520e4a69171a1064.jpg,Lichen Planus,Lichen Planus,0.999377,99.94,True,True
+lichen_planus_0347_jpg.rf.727c8f00f800a6638d88a1316990e6bf.jpg,Lichen Planus,Lichen Planus,0.99983,99.98,True,True
+lichen_planus_0350_jpg.rf.8eda4d52238910baac833f7788dabe25.jpg,Lichen Planus,Lichen Planus,0.99905,99.9,True,True
+lichen_planus_0353_jpg.rf.0be927c38f22bac97b3f92963113984f.jpg,Lichen Planus,Lichen Planus,0.999358,99.94,True,True
+lichen_planus_0356_jpg.rf.3e04f9a54e4002d8f8dd41b909d0d775.jpg,Lichen Planus,Lichen Planus,0.996513,99.65,True,True
+lichen_planus_0360_jpg.rf.5259c5ce2384769eb2bedcba8ab4bb26.jpg,Lichen Planus,Lichen Planus,0.925078,92.51,True,True
+lichen_planus_0368_jpg.rf.db10a8f855c99dcb142df2742e72f581.jpg,Lichen Planus,Lichen Planus,0.988647,98.86,True,True
+lichen_planus_0397_jpg.rf.9b689a02842bdc3bcbc1e6976660ae7d.jpg,Lichen Planus,Lichen Planus,0.989025,98.9,True,True
+lichen_planus_0401_jpg.rf.b396c2833233155284f326159bbfb906.jpg,Lichen Planus,Lichen Planus,0.995672,99.57,True,True
+lichen_planus_0424_jpg.rf.a549ddf950fd4e1dc0d8fee44e9144c1.jpg,Lichen Planus,Lichen Planus,0.977637,97.76,True,True
+lichen_planus_0430_jpg.rf.f264b21a8d36dce223565f20e738155c.jpg,Lichen Planus,Lichen Planus,0.997333,99.73,True,True
+lichen_planus_0469_jpg.rf.eebf2f56a0313bc02dbe3f82ff185504.jpg,Lichen Planus,Lichen Planus,0.991102,99.11,True,True
+lichen_planus_0481_jpg.rf.9851e45e2523be107733faa2dc355d23.jpg,Lichen Planus,Lichen Planus,0.999728,99.97,True,True
+lichen_planus_0499_jpg.rf.e546ccbbfd8c117e8ee30ce00a8b91cc.jpg,Lichen Planus,Lichen Planus,0.993047,99.3,True,True
+lichen_planus_0500_jpg.rf.ea8e0e4d65d09300a4f2ed87cb4e4074.jpg,Lichen Planus,Lichen Planus,0.997483,99.75,True,True
+lichen_planus_0513_jpg.rf.a199afdb2549d8581dd6dd03f6b8630b.jpg,Lichen Planus,Lichen Planus,0.99957,99.96,True,True
+lichen_planus_0514_jpg.rf.abf814116db5d3f53a20ce07225de253.jpg,Lichen Planus,Lichen Planus,0.999533,99.95,True,True
+lichen_planus_0517_jpg.rf.29f064564b048f9bf4edec87f25530cf.jpg,Lichen Planus,Lichen Planus,0.99846,99.85,True,True
+lichen_planus_0524_jpg.rf.91f622ccfe1a9e545cb65a1f84ea7305.jpg,Lichen Planus,Lichen Planus,0.995747,99.57,True,True
+lichen_planus_0535_jpg.rf.829477cbb13fd10594149cb28d5b515f.jpg,Lichen Planus,Lichen Planus,0.999672,99.97,True,True
+lichen_planus_0544_jpg.rf.532ff3ef91d4dcf0c7831f89064461ca.jpg,Lichen Planus,Lichen Planus,0.99772,99.77,True,True
+lichen_planus_0549_jpg.rf.01c0e8a0123d5873bdecd7a867936806.jpg,Lichen Planus,Lichen Planus,0.996959,99.7,True,True
+lichen_planus_0605_jpg.rf.40b8e0858282a58fa8fc24c0806c3ea2.jpg,Lichen Planus,Lichen Planus,0.99832,99.83,True,True
+lichen_planus_0610_jpg.rf.78d3c336ff5df63690a1100d8c085247.jpg,Lichen Planus,Lichen Planus,0.980571,98.06,True,True
+lichen_planus_0612_jpg.rf.d65d601e594ab107378d552dda4ab30c.jpg,Lichen Planus,Lichen Planus,0.999644,99.96,True,True
+lichen_planus_0628_jpg.rf.8e429e42fba2421ede48ecda041660a4.jpg,Lichen Planus,Lichen Planus,0.999794,99.98,True,True
+lichen_planus_0637_jpg.rf.cf43b2ce474ca3a08821cc9ad5471e9b.jpg,Lichen Planus,Lichen Planus,0.997551,99.76,True,True
+lichen_planus_0641_jpg.rf.f9e10832c7158127356e48cff9c94774.jpg,Lichen Planus,Lichen Planus,0.998747,99.87,True,True
+lichen_planus_0655_jpg.rf.cacf1036da31b2c719014476c82e803c.jpg,Lichen Planus,Lichen Planus,0.999905,99.99,True,True
+lichen_planus_0671_jpg.rf.ae32d9ce5beaee03c596a7ed2af18eb1.jpg,Lichen Planus,Lichen Planus,0.998471,99.85,True,True
+lichen_planus_0675_jpg.rf.984f506b2f6942c783c060e70ea3ee33.jpg,Lichen Planus,Lichen Planus,0.999863,99.99,True,True
+lichen_planus_0679_jpg.rf.ed69848e22a4479a8a0e49062f9734ba.jpg,Lichen Planus,Lichen Planus,0.999365,99.94,True,True
+lichen_planus_0683_jpg.rf.5aabb76e57c6825264b4d9ff43c85c40.jpg,Lichen Planus,Lichen Planus,0.994655,99.47,True,True
+lichen_planus_0698_jpg.rf.8ccdc86bb854c81821c07ae15fafc9e0.jpg,Lichen Planus,Lichen Planus,0.99832,99.83,True,True
+lichen_planus_0699_jpg.rf.7bf442c8e8feb44e92a11968e0632f82.jpg,Lichen Planus,Lichen Planus,0.998723,99.87,True,True
+lichen_planus_0701_jpg.rf.12a3b7537a120142bf21e68f84cc4c25.jpg,Lichen Planus,Lichen Planus,0.999674,99.97,True,True
+lichen_planus_0732_jpg.rf.b0462c2ebf9d2fe675af135bd08e0675.jpg,Lichen Planus,Lichen Planus,0.99981,99.98,True,True
+lichen_planus_0745_jpg.rf.a9be2f116ac2446729b7eed7083e79bf.jpg,Lichen Planus,Lichen Planus,0.998312,99.83,True,True
+lichen_planus_0759_jpg.rf.e4aaf147e1f6cbb1a3cfdd9a60e8e62b.jpg,Lichen Planus,Lichen Planus,0.999684,99.97,True,True
+lichen_planus_0763_jpg.rf.4ff65433ccc2b2609542ab9e5b14a943.jpg,Lichen Planus,Lichen Planus,0.983876,98.39,True,True
+lichen_planus_0777_jpg.rf.cd30a1e566a9ca5ea155210396225d3c.jpg,Lichen Planus,Lichen Planus,0.999882,99.99,True,True
+lichen_planus_0791_jpg.rf.7d1aeee0ba17367f8b467ec6e3f106de.jpg,Lichen Planus,Lichen Planus,0.999533,99.95,True,True
+lichen_planus_0803_jpg.rf.9b320fa2d3f125c2f714ad951c2e3055.jpg,Lichen Planus,Lichen Planus,0.999696,99.97,True,True
+lichen_planus_0812_jpg.rf.824ca8b294d7cc4fa0f583f2fb9bef3e.jpg,Lichen Planus,Lichen Planus,0.999163,99.92,True,True
+lichen_planus_0813_jpg.rf.61647cc0bcdc2adbef9033e8874721ae.jpg,Lichen Planus,Lichen Planus,0.992167,99.22,True,True
+lichen_planus_0823_jpg.rf.d545a345c3d6f07d920b6af99f8f29d0.jpg,Lichen Planus,Lichen Planus,0.998735,99.87,True,True
+lichen_planus_0825_jpg.rf.ecd4756092fe96e2ae6664a3715dacd0.jpg,Lichen Planus,Lichen Planus,0.997371,99.74,True,True
+lichen_planus_0826_jpg.rf.6db2ff33ab52e6d1e0d7d9c38852e9e5.jpg,Lichen Planus,Lichen Planus,0.999677,99.97,True,True
+lichen_planus_0836_jpg.rf.4afd1deee2701f09d7c6520d92750035.jpg,Lichen Planus,Lichen Planus,0.999153,99.92,True,True
+lichen_planus_0843_jpg.rf.2335a543f83c491be772b7d441f331f1.jpg,Lichen Planus,Lichen Planus,0.999772,99.98,True,True
+lichen_planus_0858_jpg.rf.8c6dcb9e8589c7f7d4488c7c1ee63b26.jpg,Lichen Planus,Lichen Planus,0.999563,99.96,True,True
+lichen_planus_0863_jpg.rf.fe8247f953738948a7d43a3213567215.jpg,Lichen Planus,Lichen Planus,0.999862,99.99,True,True
+lichen_planus_0868_jpg.rf.2b399aeceaddf625aa8f661463ad3e0d.jpg,Lichen Planus,Lichen Planus,0.999907,99.99,True,True
+lichen_planus_0898_jpg.rf.e5d1eb3ea899dd0dc0f038f8be34ddb0.jpg,Lichen Planus,Lichen Planus,0.99703,99.7,True,True
+lichen_planus_0901_jpg.rf.c63728434cac909e459cc804969c9db8.jpg,Lichen Planus,Lichen Planus,0.999787,99.98,True,True
+lichen_planus_0906_jpg.rf.6ee9d38924274ca1e1af1b683625b362.jpg,Lichen Planus,Lichen Planus,0.999826,99.98,True,True
+lichen_planus_0907_jpg.rf.a267cef633215dcc82e64cd40844e412.jpg,Lichen Planus,Lichen Planus,0.999295,99.93,True,True
+lichen_planus_0934_jpg.rf.988e17f766b2a9b3b3e849092a1da39a.jpg,Lichen Planus,Lichen Planus,0.999924,99.99,True,True
+lichen_planus_0936_jpg.rf.401eb5e394228fd747dff2b5cf8aa844.jpg,Lichen Planus,Lichen Planus,0.998679,99.87,True,True
+lichen_planus_0963_jpg.rf.742949c1ccaa077a97962469da33cf4f.jpg,Lichen Planus,Lichen Planus,0.999684,99.97,True,True
+lichen_planus_0966_jpg.rf.ab8d604e5f0f240bec9c17bcfe9b37a0.jpg,Lichen Planus,Lichen Planus,0.999924,99.99,True,True
+lichen_planus_0975_jpg.rf.a843712f5dbd85c7b4c52a10d865597d.jpg,Lichen Planus,Lichen Planus,0.997139,99.71,True,True
+lichen_planus_0980_jpg.rf.dd1af961a44e512b5a71f39ebf25791b.jpg,Lichen Planus,Lichen Planus,0.998373,99.84,True,True
+lichen_planus_0981_jpg.rf.f975e48d769545c1fe6702acf4b8da94.jpg,Lichen Planus,Lichen Planus,0.989525,98.95,True,True
+lichen_planus_0987_jpg.rf.51749e5a820fc6d459de483cff7c958d.jpg,Lichen Planus,Lichen Planus,0.999628,99.96,True,True
+lichen_planus_0992_jpg.rf.d8f128e6e6c35bdc9a42e9dce783bc22.jpg,Lichen Planus,Lichen Planus,0.997823,99.78,True,True
+lichen_planus_0996_jpg.rf.0f87f7da7a04e54cc4af5ea72c482001.jpg,Lichen Planus,Lichen Planus,0.998774,99.88,True,True
+lichen_planus_1008_jpg.rf.c39d806f42281e5c01531751b7c61420.jpg,Lichen Planus,Lichen Planus,0.980372,98.04,True,True
+lichen_planus_1009_jpg.rf.fb9651a820db1cafc949d5d43cac558f.jpg,Lichen Planus,Lichen Planus,0.999695,99.97,True,True
+lichen_planus_1026_jpg.rf.566d77232ab16c09bb8f896f2a65e006.jpg,Lichen Planus,Lichen Planus,0.982993,98.3,True,True
+lichen_planus_1039_jpg.rf.e85c3675205f1bf10e7157931e8b373a.jpg,Lichen Planus,Lichen Planus,0.984059,98.41,True,True
+lichen_planus_1042_jpg.rf.563114c1d4ce0c54c238c3d5e113636e.jpg,Lichen Planus,Lichen Planus,0.952981,95.3,True,True
+lichen_planus_1057_jpg.rf.de6c12189a50ea10e4269f19399f8b95.jpg,Lichen Planus,Lichen Planus,0.98136,98.14,True,True
+lichen_planus_1058_jpg.rf.9f23d6c8764038d7a3c05b836997b3d6.jpg,Lichen Planus,Lichen Planus,0.945226,94.52,True,True
+lichen_planus_1059_jpg.rf.dad4028188ac90297520e91ab18b5cb9.jpg,Lichen Planus,Lichen Planus,0.998936,99.89,True,True
+lichen_planus_1062_jpg.rf.cd30496b0c2e49e8e3f7790e0dd5833c.jpg,Lichen Planus,Lichen Planus,0.999834,99.98,True,True
+lichen_planus_1079_jpg.rf.50faf1d602529ff667b4141c6d57a1fc.jpg,Lichen Planus,Lichen Planus,0.971274,97.13,True,True
+lichen_planus_1099_jpg.rf.0c1d36cf5d0c4323e99ef995caf0ec40.jpg,Lichen Planus,Lichen Planus,0.999966,100.0,True,True
+lichen_planus_1107_jpg.rf.2f94c6d6cca399597e9cda911cb95a8a.jpg,Lichen Planus,Lichen Planus,0.986927,98.69,True,True
+lichen_planus_1112_jpg.rf.8c5a8204348801ab0edc5dcf059ad15f.jpg,Lichen Planus,Lichen Planus,0.99857,99.86,True,True
+lichen_planus_1133_jpg.rf.a9c7bfa03da9d0462ff89640387890e1.jpg,Lichen Planus,Lichen Planus,0.999581,99.96,True,True
+lichen_planus_1135_jpg.rf.93cd6b61ff2d80b17c079d8644a9dd94.jpg,Lichen Planus,Lichen Planus,0.997559,99.76,True,True
+lichen_planus_1163_jpg.rf.11f68e38f10a44c13e29dff2e27b91bd.jpg,Lichen Planus,Lichen Planus,0.998462,99.85,True,True
+lichen_planus_1169_jpg.rf.a07fe35ed17158d4c71869be1c9135e3.jpg,Lichen Planus,Lichen Planus,0.93762,93.76,True,True
+lichen_planus_1173_jpg.rf.dc835bee8980744ab7ae10b51c263a00.jpg,Lichen Planus,Lichen Planus,0.999288,99.93,True,True
+lichen_planus_1176_jpg.rf.6eca77ce1c7371e31f45229afe0e4e79.jpg,Lichen Planus,Lichen Planus,0.99975,99.97,True,True
+lichen_planus_1193_jpg.rf.320c94bc893cfd67f9afee9c9112071c.jpg,Lichen Planus,Lichen Planus,0.999985,100.0,True,True
+lichen_planus_1195_jpg.rf.a509ff43360c2e83743de769aa619ab6.jpg,Lichen Planus,Lichen Planus,0.996522,99.65,True,True
+exhibition_202210_0000056_jpg.rf.e4500a9df778f82476aee13da2c29241.jpg,Normal Scalp,Normal Scalp,0.998405,99.84,True,True
+exhibition_202304_0000030_jpg.rf.8d44d7cad09aaf17fc57d647d41fe191.jpg,Normal Scalp,Normal Scalp,0.998386,99.84,True,False
+exhibition_202210_0000034_jpg.rf.b1b903802b04fa16ade524edfb32aca2.jpg,Normal Scalp,Normal Scalp,0.999518,99.95,True,False
+exhibition_202304_0000071_jpg.rf.b110daf404b8ae60ecb0dc2c5006c4bb.jpg,Normal Scalp,Normal Scalp,0.999591,99.96,True,False
+exhibition_202304_0000049_jpg.rf.9a037cb2a35482bb6a497bc146b605a0.jpg,Normal Scalp,Normal Scalp,0.99564,99.56,True,False
+exhibition_202212_0000119_jpg.rf.b23ff3013a793a1f93c86b9f71bb7c1f.jpg,Normal Scalp,Normal Scalp,0.997184,99.72,True,False
+exhibition_202304_0000077_jpg.rf.c206870817cf8ba16e29ba5e39a09625.jpg,Normal Scalp,Normal Scalp,0.995475,99.55,True,False
+exhibition_202212_0000079_jpg.rf.3c461ccdc82a98832d266a939fe9580b.jpg,Normal Scalp,Normal Scalp,0.990048,99.0,True,False
+exhibition_202304_0000062_jpg.rf.e186eb98dddb16a3d6993eb021676879.jpg,Normal Scalp,Normal Scalp,0.999047,99.9,True,False
+exhibition_202212_0000052_jpg.rf.36cefeddfb37f1ef0135916c0935908d.jpg,Normal Scalp,Normal Scalp,0.99896,99.9,True,False
+exhibition_202304_0000089_jpg.rf.1d6bdbf492261b63e4cca7e9c2ad7d9a.jpg,Normal Scalp,Normal Scalp,0.998644,99.86,True,False
+exhibition_202210_0000091_jpg.rf.fd4c2f232ab6539b3f6c22e3ed0c34bd.jpg,Normal Scalp,Normal Scalp,0.996934,99.69,True,False
+exhibition_202212_0000084_jpg.rf.a0278a1da89a01f264a40f64519fa101.jpg,Normal Scalp,Normal Scalp,0.999725,99.97,True,False
+exhibition_202212_0000064_jpg.rf.126f2b8092496c1397c9e8b168dae25c.jpg,Normal Scalp,Normal Scalp,0.998299,99.83,True,False
+exhibition_202210_0000058_jpg.rf.c45920b5cd8d2f705117d9f06fd935aa.jpg,Normal Scalp,Normal Scalp,0.999956,100.0,True,False
+exhibition_202210_0000001_jpg.rf.42cc47f7a4b67cd117b307b1af49b3b7.jpg,Normal Scalp,Normal Scalp,0.999524,99.95,True,True
+exhibition_202210_0000005_jpg.rf.a90f045887e6dd080aed11e215cd9f1e.jpg,Normal Scalp,Normal Scalp,0.997393,99.74,True,False
+exhibition_202304_0000064_jpg.rf.31c2da914c94f12c6b708d51898ec925.jpg,Normal Scalp,Normal Scalp,0.997851,99.79,True,False
+exhibition_202210_0000052_jpg.rf.5e076573794e22c4e46dea0d356921a7.jpg,Normal Scalp,Normal Scalp,0.999953,100.0,True,False
+exhibition_202212_0000137_jpg.rf.593ee97f9daa4305c99b0d438250489a.jpg,Normal Scalp,Normal Scalp,0.999296,99.93,True,False
+exhibition_202210_0000075_jpg.rf.c296b4232d7a4f8f8ba2039934852180.jpg,Normal Scalp,Normal Scalp,0.999797,99.98,True,False
+exhibition_202210_0000105_jpg.rf.e10da42e88845ffc2de0dee5abe2c9ae.jpg,Normal Scalp,Normal Scalp,0.998903,99.89,True,False
+exhibition_202212_0000081_jpg.rf.69761f517a7a80665f545f4f65da7556.jpg,Normal Scalp,Normal Scalp,0.998624,99.86,True,False
+exhibition_202212_0000087_jpg.rf.cfac6745a1d30eecdb0ead2436747348.jpg,Normal Scalp,Normal Scalp,0.991983,99.2,True,False
+exhibition_202212_0000111_jpg.rf.331640ae65305c78de1d19262119eeb9.jpg,Normal Scalp,Normal Scalp,0.999685,99.97,True,False
+exhibition_202304_0000082_jpg.rf.ef85bbca9b65c69d874d81aca6e29a18.jpg,Normal Scalp,Normal Scalp,0.998893,99.89,True,False
+exhibition_202210_0000080_jpg.rf.709e73e5a1fc94b9fe1c792bd74839d3.jpg,Normal Scalp,Normal Scalp,0.998952,99.9,True,False

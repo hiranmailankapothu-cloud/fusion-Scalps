@@ -1,0 +1,31 @@
+DISEASE: Lichen Planus
+
+DESCRIPTION
+Lichen planus is an inflammatory skin condition that can affect the skin and mucosal surfaces.
+
+COMMON FEATURES
+Cutaneous lichen planus can present with:
+- Shiny, flat-topped, firm papules or plaques
+- Fine white lines called Wickham striae
+- Itching in some people
+- Scaly and itchy lesions in hypertrophic lichen planus
+- Different patterns of distribution
+
+DIAGNOSIS
+Clinical examination is important for evaluating suspected lichen planus. The appearance and distribution of lesions are considered during assessment.
+
+GENERAL MANAGEMENT
+Treatment depends on the type, location, severity, and symptoms.
+
+General measures may include avoiding products that worsen irritation and using emollients.
+
+Depending on the presentation, treatment options may include topical corticosteroids, topical calcineurin inhibitors, topical retinoids, or other treatments prescribed by a clinician.
+
+MEDICAL EVALUATION
+A dermatologist should evaluate suspected lichen planus and determine the appropriate diagnosis and treatment.
+
+An AI image prediction should not be considered a confirmed diagnosis.
+
+SOURCE
+DermNet
+https://dermnetnz.org/topics/lichen-planus

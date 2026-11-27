@@ -1,0 +1,43 @@
+DISEASE: Contact Dermatitis
+
+DESCRIPTION
+Contact dermatitis is a skin condition that occurs when something that touches the skin irritates it or causes an allergic skin reaction.
+
+COMMON FEATURES
+- Itching, which can be intense
+- Rash
+- Swelling
+- Burning or stinging
+- Tender skin
+- Dry or cracked skin
+- Blisters
+- Oozing blisters that may form crusts and scales
+
+The scalp can also be affected by contact dermatitis.
+
+CAUSES AND TRIGGERS
+Contact dermatitis can result from exposure to substances that irritate the skin or substances that cause an allergic reaction.
+
+Personal care products, fragrances, hair products, metals, chemicals, and other substances can be potential triggers.
+
+DIAGNOSIS
+A dermatologist may examine the rash and ask about health history, work, hobbies, everyday activities, and products that come into contact with the skin.
+
+Patch testing may sometimes be recommended to identify an allergen.
+
+GENERAL MANAGEMENT
+The main approach is to identify and avoid the substance causing the reaction.
+
+Depending on the situation, dermatologists may recommend treatments to relieve symptoms and reduce inflammation.
+
+Cool compresses and appropriate skin-care measures may help relieve discomfort.
+
+MEDICAL EVALUATION
+Persistent or recurring rashes should be evaluated by a dermatologist because different skin conditions can produce similar symptoms.
+
+An AI prediction should not be considered a confirmed diagnosis.
+
+SOURCE
+American Academy of Dermatology
+https://www.aad.org/public/diseases/eczema/types/contact-dermatitis/symptoms
+https://www.aad.org/public/diseases/eczema/types/contact-dermatitis/treatment

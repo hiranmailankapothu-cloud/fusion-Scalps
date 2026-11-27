@@ -1,0 +1,32 @@
+DISEASE: Alopecia Areata
+
+DESCRIPTION
+Alopecia areata is a condition that causes hair loss. Hair loss often begins as a round or oval, smooth bald patch on the scalp or beard, but it can affect other areas of the body.
+
+COMMON FEATURES
+- Sudden hair loss
+- Round or oval smooth bald patches
+- Multiple patches may develop
+- Hair loss can become more widespread in some cases
+- Some people experience itching, tingling, or burning in areas affected by hair loss
+- Nail changes can occur in some people
+
+DIAGNOSIS
+A dermatologist can diagnose alopecia areata by examining the areas of hair loss and, when appropriate, the nails. A dermatoscope may be used for closer examination.
+
+In some cases, a dermatologist may perform a hair examination or biopsy. Blood tests may also be used when appropriate to investigate conditions such as thyroid disease or nutritional deficiencies.
+
+GENERAL MANAGEMENT
+Treatment depends on factors such as the amount of hair loss, how long the hair loss has been present, the location of the hair loss, and the person's age.
+
+Some limited cases may be observed without immediate treatment because hair can regrow without treatment.
+
+Depending on the extent of hair loss, dermatologists may consider treatments such as corticosteroids, minoxidil, contact immunotherapy, or other approved treatments.
+
+MEDICAL EVALUATION
+An AI image prediction should not be considered a confirmed diagnosis. A dermatologist can evaluate the pattern of hair loss and determine whether additional examination or testing is needed.
+
+SOURCE
+American Academy of Dermatology
+https://www.aad.org/public/diseases/hair-loss/types/alopecia/symptoms
+https://www.aad.org/public/diseases/hair-loss/types/alopecia/treatment

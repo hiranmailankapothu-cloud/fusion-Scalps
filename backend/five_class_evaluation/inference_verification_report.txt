@@ -1,0 +1,109 @@
+================================================================================
+ISOLATED 5-CLASS INFERENCE VERIFICATION REPORT
+================================================================================
+
+Experimental Checkpoint: best_full_roi_fusion_5class_multiclass.pth
+SHA256: FDA4D0525EC7BC37ADCB5737B0CECAF935CDE263789E3F11EBF6C7CCFEF5EF31
+Architecture: FullImageROIFusion(num_classes=5)
+Class Mapping: [(0, 'Alopecia Areata'), (1, 'Contact Dermatitis'), (2, 'Folliculitis'), (3, 'Lichen Planus'), (4, 'Normal Scalp')]
+
+Production Checkpoint: best_full_roi_fusion.pth
+Production SHA256: 5EA3F7C05CB10233EC4128817DD9267446D0BE993E65F3E601B96333DEE2088F [UNMODIFIED & ACTIVE IN PRODUCTION]
+
+--------------------------------------------------------------------------------
+TEST SAMPLES VERIFICATION
+--------------------------------------------------------------------------------
+Category:        held_out_disease_test
+Filename:        alopecia_areata_0022_jpg.rf.18212b8b0cc6f2e385f089103007aacb.jpg
+True Label:      Alopecia Areata
+Predicted Label: Alopecia Areata (99.82%)
+YOLO Detected:   True (BBox: {'x_min': 123, 'y_min': 198, 'x_max': 468, 'y_max': 631})
+Probabilities:   {'Alopecia Areata': 99.82, 'Contact Dermatitis': 0.0, 'Folliculitis': 0.0, 'Lichen Planus': 0.0, 'Normal Scalp': 0.18}
+
+Category:        held_out_disease_test
+Filename:        alopecia_areata_0028_jpg.rf.5a832da4d3aaeebc31911b262e93ed2a.jpg
+True Label:      Alopecia Areata
+Predicted Label: Alopecia Areata (98.73%)
+YOLO Detected:   True (BBox: {'x_min': 114, 'y_min': 38, 'x_max': 459, 'y_max': 500})
+Probabilities:   {'Alopecia Areata': 98.73, 'Contact Dermatitis': 0.0, 'Folliculitis': 0.0, 'Lichen Planus': 0.0, 'Normal Scalp': 1.26}
+
+Category:        held_out_disease_test
+Filename:        contact_dermatitis_0010_jpg.rf.9371265bcc1695b1bb06bf86fa30a7db.jpg
+True Label:      Contact Dermatitis
+Predicted Label: Contact Dermatitis (99.34%)
+YOLO Detected:   True (BBox: {'x_min': 97, 'y_min': 121, 'x_max': 483, 'y_max': 462})
+Probabilities:   {'Alopecia Areata': 0.07, 'Contact Dermatitis': 99.34, 'Folliculitis': 0.04, 'Lichen Planus': 0.11, 'Normal Scalp': 0.43}
+
+Category:        held_out_disease_test
+Filename:        contact_dermatitis_0021_jpg.rf.9f73164e5c3720775860dee7ccdd3244.jpg
+True Label:      Contact Dermatitis
+Predicted Label: Contact Dermatitis (98.61%)
+YOLO Detected:   True (BBox: {'x_min': 14, 'y_min': 0, 'x_max': 370, 'y_max': 621})
+Probabilities:   {'Alopecia Areata': 0.0, 'Contact Dermatitis': 98.61, 'Folliculitis': 0.0, 'Lichen Planus': 0.01, 'Normal Scalp': 1.38}
+
+Category:        held_out_disease_test
+Filename:        folliculitis_0013_jpg.rf.d14447327aa84a02db201726a0000778.jpg
+True Label:      Folliculitis
+Predicted Label: Folliculitis (99.95%)
+YOLO Detected:   True (BBox: {'x_min': 59, 'y_min': 145, 'x_max': 589, 'y_max': 640})
+Probabilities:   {'Alopecia Areata': 0.0, 'Contact Dermatitis': 0.0, 'Folliculitis': 99.95, 'Lichen Planus': 0.04, 'Normal Scalp': 0.0}
+
+Category:        held_out_disease_test
+Filename:        folliculitis_0016_jpg.rf.4e243806a570f4c74300d1a91f32946e.jpg
+True Label:      Folliculitis
+Predicted Label: Folliculitis (99.91%)
+YOLO Detected:   True (BBox: {'x_min': 99, 'y_min': 209, 'x_max': 640, 'y_max': 492})
+Probabilities:   {'Alopecia Areata': 0.02, 'Contact Dermatitis': 0.07, 'Folliculitis': 99.91, 'Lichen Planus': 0.0, 'Normal Scalp': 0.0}
+
+Category:        held_out_disease_test
+Filename:        lichen_planus_0004_jpg.rf.1809397e307a92efe8eb5187aa5bc513.jpg
+True Label:      Lichen Planus
+Predicted Label: Lichen Planus (99.98%)
+YOLO Detected:   True (BBox: {'x_min': 0, 'y_min': 12, 'x_max': 531, 'y_max': 614})
+Probabilities:   {'Alopecia Areata': 0.01, 'Contact Dermatitis': 0.0, 'Folliculitis': 0.01, 'Lichen Planus': 99.98, 'Normal Scalp': 0.0}
+
+Category:        held_out_disease_test
+Filename:        lichen_planus_0021_jpg.rf.e26212fad4876c92dc33d168edec4d78.jpg
+True Label:      Lichen Planus
+Predicted Label: Lichen Planus (99.99%)
+YOLO Detected:   True (BBox: {'x_min': 284, 'y_min': 171, 'x_max': 585, 'y_max': 604})
+Probabilities:   {'Alopecia Areata': 0.0, 'Contact Dermatitis': 0.0, 'Folliculitis': 0.0, 'Lichen Planus': 99.99, 'Normal Scalp': 0.0}
+
+Category:        held_out_normal_test
+Filename:        exhibition_202210_0000056_jpg.rf.e4500a9df778f82476aee13da2c29241.jpg
+True Label:      Normal Scalp
+Predicted Label: Normal Scalp (99.84%)
+YOLO Detected:   True (BBox: {'x_min': 167, 'y_min': 154, 'x_max': 756, 'y_max': 527})
+Probabilities:   {'Alopecia Areata': 0.01, 'Contact Dermatitis': 0.15, 'Folliculitis': 0.0, 'Lichen Planus': 0.0, 'Normal Scalp': 99.84}
+
+Category:        held_out_normal_test
+Filename:        exhibition_202304_0000030_jpg.rf.8d44d7cad09aaf17fc57d647d41fe191.jpg
+True Label:      Normal Scalp
+Predicted Label: Normal Scalp (99.84%)
+YOLO Detected:   False (BBox: None)
+Probabilities:   {'Alopecia Areata': 0.08, 'Contact Dermatitis': 0.01, 'Folliculitis': 0.0, 'Lichen Planus': 0.07, 'Normal Scalp': 99.84}
+
+Category:        additional_healthy_validation_held_out
+Filename:        1710878034433_IMG_20240311_235338707_jpg.rf.fa44dfaf402a20019b94961388e54887.jpg
+True Label:      Normal Scalp
+Predicted Label: Normal Scalp (91.49%)
+YOLO Detected:   False (BBox: None)
+Probabilities:   {'Alopecia Areata': 8.42, 'Contact Dermatitis': 0.01, 'Folliculitis': 0.01, 'Lichen Planus': 0.06, 'Normal Scalp': 91.49}
+
+Category:        additional_healthy_validation_held_out
+Filename:        1710880691302_inbound3716392961792012426_jpg.rf.39f794c42f645a0b894a63772375ea6d.jpg
+True Label:      Normal Scalp
+Predicted Label: Alopecia Areata (61.25%)
+YOLO Detected:   False (BBox: None)
+Probabilities:   {'Alopecia Areata': 61.25, 'Contact Dermatitis': 0.27, 'Folliculitis': 0.14, 'Lichen Planus': 0.4, 'Normal Scalp': 37.93}
+
+Category:        user_uploaded_session_image
+Filename:        5dab78a7-009e-4910-bbb3-3862407f6c49.webp
+True Label:      Unknown / Self-reported 'no diseases'
+Predicted Label: Normal Scalp (99.79%)
+YOLO Detected:   False (BBox: None)
+Probabilities:   {'Alopecia Areata': 0.09, 'Contact Dermatitis': 0.04, 'Folliculitis': 0.0, 'Lichen Planus': 0.08, 'Normal Scalp': 99.79}
+
+================================================================================
+ALL VERIFICATION CHECKS PASSED
+================================================================================

@@ -1,0 +1,437 @@
+{
+    "verification_title": "Isolated 5-Class FullImageROIFusion Inference Verification",
+    "experimental_checkpoint": {
+        "filename": "best_full_roi_fusion_5class_multiclass.pth",
+        "path": "C:\\Users\\akash\\Downloads\\Fusion-Scalp(modified) (2)\\Fusion-Scalp(modified)\\dth fusions\\dth fusions\\Fusion-scalp\\backend\\dth\\models\\best_full_roi_fusion_5class_multiclass.pth",
+        "sha256": "FDA4D0525EC7BC37ADCB5737B0CECAF935CDE263789E3F11EBF6C7CCFEF5EF31",
+        "size_bytes": 224679433,
+        "classes": [
+            "Alopecia Areata",
+            "Contact Dermatitis",
+            "Folliculitis",
+            "Lichen Planus",
+            "Normal Scalp"
+        ]
+    },
+    "production_checkpoint": {
+        "filename": "best_full_roi_fusion.pth",
+        "path": "C:\\Users\\akash\\Downloads\\Fusion-Scalp(modified) (2)\\Fusion-Scalp(modified)\\dth fusions\\dth fusions\\Fusion-scalp\\backend\\dth\\models\\best_full_roi_fusion.pth",
+        "sha256": "5EA3F7C05CB10233EC4128817DD9267446D0BE993E65F3E601B96333DEE2088F",
+        "verified_unmodified": true,
+        "active_production_classes": [
+            "Alopecia Areata",
+            "Contact Dermatitis",
+            "Folliculitis",
+            "Lichen Planus"
+        ]
+    },
+    "architecture_verification": {
+        "model_class": "FullImageROIFusion",
+        "num_classes": 5,
+        "classifier_0_shape": [
+            256,
+            1536
+        ],
+        "classifier_3_shape": [
+            5,
+            256
+        ],
+        "output_batch_shape": [
+            2,
+            5
+        ],
+        "softmax_sum_valid": true,
+        "class_mapping_verified": true
+    },
+    "preprocessing_verification": {
+        "image_resize": "224x224",
+        "color_mode": "RGB",
+        "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+        ],
+        "yolo_model": "best.pt (YOLO11n)",
+        "yolo_confidence_threshold": 0.1,
+        "yolo_bbox_padding": "10% horizontal and vertical",
+        "yolo_fallback": "Full image if no lesion detected",
+        "exact_match_with_training": true
+    },
+    "sample_inference_results": [
+        {
+            "category": "held_out_disease_test",
+            "filename": "alopecia_areata_0022_jpg.rf.18212b8b0cc6f2e385f089103007aacb.jpg",
+            "true_label": "Alopecia Areata",
+            "predicted_label": "Alopecia Areata",
+            "predicted_index": 0,
+            "confidence": 0.998166,
+            "confidence_percent": 99.82,
+            "probabilities": {
+                "Alopecia Areata": 0.998166,
+                "Contact Dermatitis": 1e-06,
+                "Folliculitis": 2.2e-05,
+                "Lichen Planus": 4e-06,
+                "Normal Scalp": 0.001807
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 99.82,
+                "Contact Dermatitis": 0.0,
+                "Folliculitis": 0.0,
+                "Lichen Planus": 0.0,
+                "Normal Scalp": 0.18
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 123,
+                "y_min": 198,
+                "x_max": 468,
+                "y_max": 631
+            }
+        },
+        {
+            "category": "held_out_disease_test",
+            "filename": "alopecia_areata_0028_jpg.rf.5a832da4d3aaeebc31911b262e93ed2a.jpg",
+            "true_label": "Alopecia Areata",
+            "predicted_label": "Alopecia Areata",
+            "predicted_index": 0,
+            "confidence": 0.987336,
+            "confidence_percent": 98.73,
+            "probabilities": {
+                "Alopecia Areata": 0.987336,
+                "Contact Dermatitis": 3e-06,
+                "Folliculitis": 3.4e-05,
+                "Lichen Planus": 3.5e-05,
+                "Normal Scalp": 0.012593
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 98.73,
+                "Contact Dermatitis": 0.0,
+                "Folliculitis": 0.0,
+                "Lichen Planus": 0.0,
+                "Normal Scalp": 1.26
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 114,
+                "y_min": 38,
+                "x_max": 459,
+                "y_max": 500
+            }
+        },
+        {
+            "category": "held_out_disease_test",
+            "filename": "contact_dermatitis_0010_jpg.rf.9371265bcc1695b1bb06bf86fa30a7db.jpg",
+            "true_label": "Contact Dermatitis",
+            "predicted_label": "Contact Dermatitis",
+            "predicted_index": 1,
+            "confidence": 0.993417,
+            "confidence_percent": 99.34,
+            "probabilities": {
+                "Alopecia Areata": 0.000733,
+                "Contact Dermatitis": 0.993417,
+                "Folliculitis": 0.000442,
+                "Lichen Planus": 0.001133,
+                "Normal Scalp": 0.004276
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.07,
+                "Contact Dermatitis": 99.34,
+                "Folliculitis": 0.04,
+                "Lichen Planus": 0.11,
+                "Normal Scalp": 0.43
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 97,
+                "y_min": 121,
+                "x_max": 483,
+                "y_max": 462
+            }
+        },
+        {
+            "category": "held_out_disease_test",
+            "filename": "contact_dermatitis_0021_jpg.rf.9f73164e5c3720775860dee7ccdd3244.jpg",
+            "true_label": "Contact Dermatitis",
+            "predicted_label": "Contact Dermatitis",
+            "predicted_index": 1,
+            "confidence": 0.986054,
+            "confidence_percent": 98.61,
+            "probabilities": {
+                "Alopecia Areata": 2.5e-05,
+                "Contact Dermatitis": 0.986054,
+                "Folliculitis": 3.2e-05,
+                "Lichen Planus": 0.000124,
+                "Normal Scalp": 0.013765
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.0,
+                "Contact Dermatitis": 98.61,
+                "Folliculitis": 0.0,
+                "Lichen Planus": 0.01,
+                "Normal Scalp": 1.38
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 14,
+                "y_min": 0,
+                "x_max": 370,
+                "y_max": 621
+            }
+        },
+        {
+            "category": "held_out_disease_test",
+            "filename": "folliculitis_0013_jpg.rf.d14447327aa84a02db201726a0000778.jpg",
+            "true_label": "Folliculitis",
+            "predicted_label": "Folliculitis",
+            "predicted_index": 2,
+            "confidence": 0.999504,
+            "confidence_percent": 99.95,
+            "probabilities": {
+                "Alopecia Areata": 1.7e-05,
+                "Contact Dermatitis": 3.4e-05,
+                "Folliculitis": 0.999504,
+                "Lichen Planus": 0.000438,
+                "Normal Scalp": 7e-06
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.0,
+                "Contact Dermatitis": 0.0,
+                "Folliculitis": 99.95,
+                "Lichen Planus": 0.04,
+                "Normal Scalp": 0.0
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 59,
+                "y_min": 145,
+                "x_max": 589,
+                "y_max": 640
+            }
+        },
+        {
+            "category": "held_out_disease_test",
+            "filename": "folliculitis_0016_jpg.rf.4e243806a570f4c74300d1a91f32946e.jpg",
+            "true_label": "Folliculitis",
+            "predicted_label": "Folliculitis",
+            "predicted_index": 2,
+            "confidence": 0.999127,
+            "confidence_percent": 99.91,
+            "probabilities": {
+                "Alopecia Areata": 0.000167,
+                "Contact Dermatitis": 0.000654,
+                "Folliculitis": 0.999127,
+                "Lichen Planus": 1.5e-05,
+                "Normal Scalp": 3.7e-05
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.02,
+                "Contact Dermatitis": 0.07,
+                "Folliculitis": 99.91,
+                "Lichen Planus": 0.0,
+                "Normal Scalp": 0.0
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 99,
+                "y_min": 209,
+                "x_max": 640,
+                "y_max": 492
+            }
+        },
+        {
+            "category": "held_out_disease_test",
+            "filename": "lichen_planus_0004_jpg.rf.1809397e307a92efe8eb5187aa5bc513.jpg",
+            "true_label": "Lichen Planus",
+            "predicted_label": "Lichen Planus",
+            "predicted_index": 3,
+            "confidence": 0.99985,
+            "confidence_percent": 99.98,
+            "probabilities": {
+                "Alopecia Areata": 6.7e-05,
+                "Contact Dermatitis": 0.0,
+                "Folliculitis": 6e-05,
+                "Lichen Planus": 0.99985,
+                "Normal Scalp": 2.3e-05
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.01,
+                "Contact Dermatitis": 0.0,
+                "Folliculitis": 0.01,
+                "Lichen Planus": 99.98,
+                "Normal Scalp": 0.0
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 0,
+                "y_min": 12,
+                "x_max": 531,
+                "y_max": 614
+            }
+        },
+        {
+            "category": "held_out_disease_test",
+            "filename": "lichen_planus_0021_jpg.rf.e26212fad4876c92dc33d168edec4d78.jpg",
+            "true_label": "Lichen Planus",
+            "predicted_label": "Lichen Planus",
+            "predicted_index": 3,
+            "confidence": 0.999921,
+            "confidence_percent": 99.99,
+            "probabilities": {
+                "Alopecia Areata": 1.3e-05,
+                "Contact Dermatitis": 7e-06,
+                "Folliculitis": 3.8e-05,
+                "Lichen Planus": 0.999921,
+                "Normal Scalp": 2.1e-05
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.0,
+                "Contact Dermatitis": 0.0,
+                "Folliculitis": 0.0,
+                "Lichen Planus": 99.99,
+                "Normal Scalp": 0.0
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 284,
+                "y_min": 171,
+                "x_max": 585,
+                "y_max": 604
+            }
+        },
+        {
+            "category": "held_out_normal_test",
+            "filename": "exhibition_202210_0000056_jpg.rf.e4500a9df778f82476aee13da2c29241.jpg",
+            "true_label": "Normal Scalp",
+            "predicted_label": "Normal Scalp",
+            "predicted_index": 4,
+            "confidence": 0.998405,
+            "confidence_percent": 99.84,
+            "probabilities": {
+                "Alopecia Areata": 8.4e-05,
+                "Contact Dermatitis": 0.001479,
+                "Folliculitis": 1e-06,
+                "Lichen Planus": 3.1e-05,
+                "Normal Scalp": 0.998405
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.01,
+                "Contact Dermatitis": 0.15,
+                "Folliculitis": 0.0,
+                "Lichen Planus": 0.0,
+                "Normal Scalp": 99.84
+            },
+            "yolo_detected": true,
+            "roi_bbox": {
+                "x_min": 167,
+                "y_min": 154,
+                "x_max": 756,
+                "y_max": 527
+            }
+        },
+        {
+            "category": "held_out_normal_test",
+            "filename": "exhibition_202304_0000030_jpg.rf.8d44d7cad09aaf17fc57d647d41fe191.jpg",
+            "true_label": "Normal Scalp",
+            "predicted_label": "Normal Scalp",
+            "predicted_index": 4,
+            "confidence": 0.998386,
+            "confidence_percent": 99.84,
+            "probabilities": {
+                "Alopecia Areata": 0.000843,
+                "Contact Dermatitis": 7.6e-05,
+                "Folliculitis": 2.5e-05,
+                "Lichen Planus": 0.00067,
+                "Normal Scalp": 0.998386
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.08,
+                "Contact Dermatitis": 0.01,
+                "Folliculitis": 0.0,
+                "Lichen Planus": 0.07,
+                "Normal Scalp": 99.84
+            },
+            "yolo_detected": false,
+            "roi_bbox": null
+        },
+        {
+            "category": "additional_healthy_validation_held_out",
+            "filename": "1710878034433_IMG_20240311_235338707_jpg.rf.fa44dfaf402a20019b94961388e54887.jpg",
+            "true_label": "Normal Scalp",
+            "predicted_label": "Normal Scalp",
+            "predicted_index": 4,
+            "confidence": 0.914863,
+            "confidence_percent": 91.49,
+            "probabilities": {
+                "Alopecia Areata": 0.084209,
+                "Contact Dermatitis": 0.000146,
+                "Folliculitis": 0.000144,
+                "Lichen Planus": 0.000638,
+                "Normal Scalp": 0.914863
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 8.42,
+                "Contact Dermatitis": 0.01,
+                "Folliculitis": 0.01,
+                "Lichen Planus": 0.06,
+                "Normal Scalp": 91.49
+            },
+            "yolo_detected": false,
+            "roi_bbox": null
+        },
+        {
+            "category": "additional_healthy_validation_held_out",
+            "filename": "1710880691302_inbound3716392961792012426_jpg.rf.39f794c42f645a0b894a63772375ea6d.jpg",
+            "true_label": "Normal Scalp",
+            "predicted_label": "Alopecia Areata",
+            "predicted_index": 0,
+            "confidence": 0.612509,
+            "confidence_percent": 61.25,
+            "probabilities": {
+                "Alopecia Areata": 0.612509,
+                "Contact Dermatitis": 0.002737,
+                "Folliculitis": 0.001393,
+                "Lichen Planus": 0.004043,
+                "Normal Scalp": 0.379319
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 61.25,
+                "Contact Dermatitis": 0.27,
+                "Folliculitis": 0.14,
+                "Lichen Planus": 0.4,
+                "Normal Scalp": 37.93
+            },
+            "yolo_detected": false,
+            "roi_bbox": null
+        },
+        {
+            "category": "user_uploaded_session_image",
+            "filename": "5dab78a7-009e-4910-bbb3-3862407f6c49.webp",
+            "true_label": "Unknown / Self-reported 'no diseases'",
+            "predicted_label": "Normal Scalp",
+            "predicted_index": 4,
+            "confidence": 0.997928,
+            "confidence_percent": 99.79,
+            "probabilities": {
+                "Alopecia Areata": 0.000895,
+                "Contact Dermatitis": 0.000374,
+                "Folliculitis": 2e-06,
+                "Lichen Planus": 0.000802,
+                "Normal Scalp": 0.997928
+            },
+            "probabilities_percent": {
+                "Alopecia Areata": 0.09,
+                "Contact Dermatitis": 0.04,
+                "Folliculitis": 0.0,
+                "Lichen Planus": 0.08,
+                "Normal Scalp": 99.79
+            },
+            "yolo_detected": false,
+            "roi_bbox": null
+        }
+    ]
+}

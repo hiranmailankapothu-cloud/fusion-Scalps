@@ -1,0 +1,28 @@
+FUSION SCALP PRODUCTION MODEL EVALUATION REPORT
+Model Checkpoint: models/best_full_roi_fusion.pth
+Checkpoint SHA256: 5EA3F7C05CB10233EC4128817DD9267446D0BE993E65F3E601B96333DEE2088F
+Evaluated Test Samples: 480 images (120 per class)
+Overall Accuracy: 100.0000%
+Macro Precision: 100.0000%
+Macro Recall: 100.0000%
+Macro F1-Score: 100.0000%
+Weighted F1-Score: 100.0000%
+
+CLASSIFICATION REPORT:
+                    precision    recall  f1-score   support
+
+   Alopecia Areata     1.0000    1.0000    1.0000       120
+Contact Dermatitis     1.0000    1.0000    1.0000       120
+      Folliculitis     1.0000    1.0000    1.0000       120
+     Lichen Planus     1.0000    1.0000    1.0000       120
+
+          accuracy                         1.0000       480
+         macro avg     1.0000    1.0000    1.0000       480
+      weighted avg     1.0000    1.0000    1.0000       480
+
+
+CONFUSION MATRIX (Labels: Alopecia Areata, Contact Dermatitis, Folliculitis, Lichen Planus):
+[[120   0   0   0]
+ [  0 120   0   0]
+ [  0   0 120   0]
+ [  0   0   0 120]]

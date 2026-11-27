@@ -1,0 +1,319 @@
+{
+    "checkpoint_filename": "best_full_roi_fusion_5class_multiclass.pth",
+    "checkpoint_sha256": "FDA4D0525EC7BC37ADCB5737B0CECAF935CDE263789E3F11EBF6C7CCFEF5EF31",
+    "base_checkpoint_sha256": "5EA3F7C05CB10233EC4128817DD9267446D0BE993E65F3E601B96333DEE2088F",
+    "architecture": "FullImageROIFusion (Dual ConvNeXt-V2 Tiny)",
+    "num_classes": 5,
+    "classes": [
+        "Alopecia Areata",
+        "Contact Dermatitis",
+        "Folliculitis",
+        "Lichen Planus",
+        "Normal Scalp"
+    ],
+    "train_samples": 3488,
+    "val_samples": 987,
+    "test_samples": 507,
+    "best_epoch": 1,
+    "best_val_metrics": {
+        "epoch": 1,
+        "val_loss": 0.013957650400698185,
+        "val_acc": 0.9989868287740629,
+        "macro_precision": 0.9991701244813278,
+        "macro_recall": 0.9925925925925926,
+        "macro_f1": 0.9958106146785392,
+        "weighted_f1": 0.9989783237474928,
+        "per_class": {
+            "Alopecia Areata": {
+                "precision": 0.995850622406639,
+                "recall": 1.0,
+                "f1": 0.997920997920998,
+                "support": 240
+            },
+            "Contact Dermatitis": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 240
+            },
+            "Folliculitis": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 240
+            },
+            "Lichen Planus": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 240
+            },
+            "Normal Scalp": {
+                "precision": 1.0,
+                "recall": 0.9629629629629629,
+                "f1": 0.9811320754716981,
+                "support": 27
+            }
+        },
+        "confusion_matrix": [
+            [
+                240,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                240,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                240,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                240,
+                0
+            ],
+            [
+                1,
+                0,
+                0,
+                0,
+                26
+            ]
+        ],
+        "disease_to_normal_fp": 0,
+        "normal_to_disease_fn": 1
+    },
+    "test_overall_accuracy": 100.0,
+    "test_macro_precision": 100.0,
+    "test_macro_recall": 100.0,
+    "test_macro_f1": 100.0,
+    "test_weighted_f1": 100.0,
+    "test_disease_to_normal_fp": 0,
+    "test_normal_to_disease_fn": 0,
+    "per_class_metrics": {
+        "Alopecia Areata": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        },
+        "Contact Dermatitis": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        },
+        "Folliculitis": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        },
+        "Lichen Planus": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 120
+        },
+        "Normal Scalp": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 27
+        }
+    },
+    "confusion_matrix": [
+        [
+            120,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            120,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            120,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            120,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            27
+        ]
+    ],
+    "training_history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.0761,
+            "train_acc": 99.14,
+            "val_loss": 0.014,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.007,
+            "train_acc": 99.97,
+            "val_loss": 0.0132,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.0059,
+            "train_acc": 99.94,
+            "val_loss": 0.0131,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 4,
+            "train_loss": 0.0032,
+            "train_acc": 100.0,
+            "val_loss": 0.0194,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 5,
+            "train_loss": 0.0019,
+            "train_acc": 100.0,
+            "val_loss": 0.019,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 6,
+            "train_loss": 0.0011,
+            "train_acc": 100.0,
+            "val_loss": 0.0205,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 7,
+            "train_loss": 0.0007,
+            "train_acc": 100.0,
+            "val_loss": 0.0231,
+            "val_acc": 99.8,
+            "macro_f1": 99.15,
+            "weighted_f1": 99.79,
+            "normal_recall": 92.59,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 2
+        },
+        {
+            "epoch": 8,
+            "train_loss": 0.0008,
+            "train_acc": 100.0,
+            "val_loss": 0.0205,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 9,
+            "train_loss": 0.0005,
+            "train_acc": 100.0,
+            "val_loss": 0.0234,
+            "val_acc": 99.8,
+            "macro_f1": 99.15,
+            "weighted_f1": 99.79,
+            "normal_recall": 92.59,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 2
+        },
+        {
+            "epoch": 10,
+            "train_loss": 0.0005,
+            "train_acc": 100.0,
+            "val_loss": 0.0217,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        },
+        {
+            "epoch": 11,
+            "train_loss": 0.0004,
+            "train_acc": 100.0,
+            "val_loss": 0.0236,
+            "val_acc": 99.9,
+            "macro_f1": 99.58,
+            "weighted_f1": 99.9,
+            "normal_recall": 96.3,
+            "normal_precision": 100.0,
+            "disease_to_normal_fp": 0,
+            "normal_to_disease_fn": 1
+        }
+    ]
+}
